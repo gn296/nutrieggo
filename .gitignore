@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+node_modules/
+.env
+.env.*
+!.env.example
+# Keys and downloads that must never be committed
+*service-account*.json
+*firebase-adminsdk*.json
+*backup-key*
+*.dump
+*.age
+_to_delete/
+*.zip
+emu/

@@ -1,0 +1,2675 @@
+{
+ "content_read_at": "2026-12-29T00:00:00.000Z",
+ "settings": {
+  "business": {
+   "map_lat": 19.3551399,
+   "map_lng": 74.589358,
+   "legal_name": "Sandip Natural Farms Pvt. Ltd."
+  },
+  "phones": [
+   "+919579382332",
+   "+917219687798"
+  ],
+  "whatsapp": "+919579382332",
+  "email": "info@sandipnaturalfarms.in",
+  "address": {
+   "en": "Baragaon Nandur, Taluka Rahuri, District Ahilyanagar, Maharashtra 413705",
+   "mr": "बारागाव नांदूर, ता. राहुरी, जि. अहिल्यानगर, महाराष्ट्र 413705"
+  },
+  "hours": {
+   "en": "Monday to Saturday, 9 am to 6 pm (test)",
+   "mr": "सोमवार ते शनिवार, सकाळी ९ ते संध्याकाळी ६ (चाचणी)"
+  },
+  "social_links": [
+   {
+    "url": "https://instagram.com/sandipaghav_",
+    "name": "Instagram"
+   },
+   {
+    "url": "https://facebook.com/sandip.aghav.5",
+    "name": "Facebook"
+   },
+   {
+    "url": "https://youtube.com/@sandipaghav_",
+    "name": "YouTube"
+   }
+  ],
+  "fssai": null,
+  "content_status": {
+   "temporary": true
+  }
+ },
+ "categories": [
+  {
+   "slug": "gavran-chicken",
+   "name": {
+    "en": "Gavran chicken",
+    "mr": "गावरान चिकन"
+   },
+   "description": {
+    "en": "By the kilo, for homes, hotels and events.",
+    "mr": "घर, हॉटेल आणि कार्यक्रमांसाठी, किलोप्रमाणे."
+   },
+   "image": {
+    "public_id": "stand-in/rooster-dark",
+    "width": 1024,
+    "height": 768,
+    "alt_text": {
+     "en": "A dark red cock standing on bare earth",
+     "mr": "मातीवर उभा असलेला गडद लाल कोंबडा"
+    },
+    "is_stand_in": true
+   }
+  },
+  {
+   "slug": "gavran-eggs",
+   "name": {
+    "en": "Gavran eggs",
+    "mr": "गावरान अंडी"
+   },
+   "description": {
+    "en": "Packs of 6, 12 and 30.",
+    "mr": "६, १२ आणि ३० अंड्यांचे पॅक."
+   },
+   "image": {
+    "public_id": "stand-in/eggs-straw",
+    "width": 1024,
+    "height": 683,
+    "alt_text": {
+     "en": "Brown eggs lying in straw",
+     "mr": "पेंढ्यावर ठेवलेली तपकिरी अंडी"
+    },
+    "is_stand_in": true
+   }
+  },
+  {
+   "slug": "gavran-chicks",
+   "name": {
+    "en": "Gavran chicks",
+    "mr": "गावरान पिल्ले"
+   },
+   "description": {
+    "en": "At 1 day, 15 days and 1 month old.",
+    "mr": "१ दिवस, १५ दिवस आणि १ महिन्याची."
+   },
+   "image": {
+    "public_id": "stand-in/chick-day-old",
+    "width": 758,
+    "height": 1024,
+    "alt_text": {
+     "en": "Close view of a pale yellow chick",
+     "mr": "फिकट पिवळ्या पिल्लाचा जवळून घेतलेला फोटो"
+    },
+    "is_stand_in": true
+   }
+  },
+  {
+   "slug": "other-farm-products",
+   "name": {
+    "en": "Other farm products",
+    "mr": "इतर उत्पादने"
+   },
+   "description": {
+    "en": "Hens, feed and compost.",
+    "mr": "कोंबड्या, खाद्य आणि खत."
+   },
+   "image": {
+    "public_id": "stand-in/hens-grass",
+    "width": 1024,
+    "height": 768,
+    "alt_text": {
+     "en": "Red-brown hens walking on green grass",
+     "mr": "हिरव्या गवतावर फिरणाऱ्या तांबूस कोंबड्या"
+    },
+    "is_stand_in": true
+   }
+  }
+ ],
+ "services": [
+  {
+   "slug": "training",
+   "name": {
+    "en": "Poultry farming training",
+    "mr": "कुक्कुटपालन प्रशिक्षण"
+   },
+   "summary": {
+    "en": "Classroom and practical sessions on raising Gavran birds.",
+    "mr": "गावरान कोंबड्या पाळण्याचे वर्गातील आणि प्रत्यक्ष प्रशिक्षण."
+   },
+   "audience": {
+    "en": "First-time farmers",
+    "mr": "नवीन शेतकरी"
+   },
+   "description": null,
+   "image": {
+    "public_id": "stand-in/chicks-feeder",
+    "width": 1024,
+    "height": 768,
+    "alt_text": {
+     "en": "Chicks resting beside a feeder and drinker",
+     "mr": "खाद्य आणि पाण्याच्या भांड्याजवळ बसलेली पिल्ले"
+    },
+    "is_stand_in": true
+   }
+  },
+  {
+   "slug": "farm-planning",
+   "name": {
+    "en": "Farm planning and consultation",
+    "mr": "फार्मचे नियोजन आणि सल्ला"
+   },
+   "summary": {
+    "en": "Help with shed size, layout, equipment and daily work before you spend money.",
+    "mr": "खर्च करण्याआधी शेडचा आकार, रचना, साहित्य आणि रोजच्या कामाबद्दल मार्गदर्शन."
+   },
+   "audience": {
+    "en": "Anyone planning a shed",
+    "mr": "शेड बांधण्याचा विचार करणारे"
+   },
+   "description": null,
+   "image": {
+    "public_id": "stand-in/poultry-shed",
+    "width": 1024,
+    "height": 768,
+    "alt_text": {
+     "en": "An open-sided poultry shed full of birds",
+     "mr": "कोंबड्यांनी भरलेली उघड्या बाजूंची शेड"
+    },
+    "is_stand_in": true
+   }
+  },
+  {
+   "slug": "chick-supply",
+   "name": {
+    "en": "Chick supply",
+    "mr": "पिल्लांचा पुरवठा"
+   },
+   "summary": {
+    "en": "Gavran chicks at three ages, booked ahead for your batch.",
+    "mr": "तीन वयोगटांतील गावरान पिल्ले, तुमच्या बॅचसाठी आगाऊ नोंदणीसह."
+   },
+   "audience": {
+    "en": "Farmers starting a new batch",
+    "mr": "नवीन बॅच सुरू करणारे शेतकरी"
+   },
+   "description": null,
+   "image": {
+    "public_id": "stand-in/chicks-crates",
+    "width": 1024,
+    "height": 768,
+    "alt_text": {
+     "en": "Day-old chicks in ventilated transport boxes",
+     "mr": "हवेशीर खोक्यांमध्ये एक दिवसाची पिल्ले"
+    },
+    "is_stand_in": true
+   }
+  },
+  {
+   "slug": "contract-farming",
+   "name": {
+    "en": "Contract farming",
+    "mr": "करार शेती"
+   },
+   "summary": {
+    "en": "A working arrangement between your farm and ours. Ask us for the terms.",
+    "mr": "तुमच्या आणि आमच्या फार्ममधील कामाची व्यवस्था. अटी आम्हाला विचारा."
+   },
+   "audience": {
+    "en": "Farmers with a shed",
+    "mr": "शेड असलेले शेतकरी"
+   },
+   "description": null,
+   "image": {
+    "public_id": "stand-in/flock-outdoors",
+    "width": 1024,
+    "height": 768,
+    "alt_text": {
+     "en": "A flock of brown hens on open ground",
+     "mr": "मोकळ्या जागेतील तपकिरी कोंबड्यांचा कळप"
+    },
+    "is_stand_in": true
+   }
+  },
+  {
+   "slug": "feed-equipment",
+   "name": {
+    "en": "Feed and equipment",
+    "mr": "खाद्य आणि साहित्य"
+   },
+   "summary": {
+    "en": "Feed, feeders and drinkers for each stage of growth.",
+    "mr": "वाढीच्या प्रत्येक टप्प्यासाठी खाद्य, खाद्याची आणि पाण्याची भांडी."
+   },
+   "audience": {
+    "en": "Running farms",
+    "mr": "सुरू असलेले फार्म"
+   },
+   "description": null,
+   "image": {
+    "public_id": "stand-in/flock-feeding",
+    "width": 1024,
+    "height": 684,
+    "alt_text": {
+     "en": "Hens gathered around a feed bowl",
+     "mr": "खाद्याच्या भांड्याभोवती जमलेल्या कोंबड्या"
+    },
+    "is_stand_in": true
+   }
+  },
+  {
+   "slug": "support",
+   "name": {
+    "en": "Support after you buy",
+    "mr": "खरेदीनंतर मदत"
+   },
+   "summary": {
+    "en": "Call us when something on the farm does not look right.",
+    "mr": "फार्मवर काही वेगळे वाटल्यास आम्हाला फोन करा."
+   },
+   "audience": {
+    "en": "Farmers who bought chicks from us",
+    "mr": "आमच्याकडून पिल्ले घेतलेले शेतकरी"
+   },
+   "description": null,
+   "image": {
+    "public_id": "stand-in/flock-shed",
+    "width": 1024,
+    "height": 684,
+    "alt_text": {
+     "en": "A cock and three hens in a yard",
+     "mr": "अंगणात एक कोंबडा आणि तीन कोंबड्या"
+    },
+    "is_stand_in": true
+   }
+  }
+ ],
+ "branches": [
+  {
+   "branch_no": 1,
+   "name": {
+    "en": "Test branch 1",
+    "mr": "चाचणी शाखा १"
+   },
+   "address": {
+    "en": "Test address 1, District Ahilyanagar",
+    "mr": "चाचणी पत्ता १, जि. अहिल्यानगर"
+   },
+   "district": null,
+   "phones": [
+    "+919579382332"
+   ],
+   "map_url": null,
+   "opened_on": null,
+   "ownership": null
+  },
+  {
+   "branch_no": 2,
+   "name": {
+    "en": "Test branch 2",
+    "mr": "चाचणी शाखा २"
+   },
+   "address": {
+    "en": "Test address 2, District Ahilyanagar",
+    "mr": "चाचणी पत्ता २, जि. अहिल्यानगर"
+   },
+   "district": null,
+   "phones": [
+    "+919579382332"
+   ],
+   "map_url": null,
+   "opened_on": null,
+   "ownership": null
+  }
+ ],
+ "testimonials": [],
+ "faqs": [
+  {
+   "topic": "orders",
+   "question": {
+    "en": "How do I order?",
+    "mr": "ऑर्डर कशी द्यायची?"
+   },
+   "answer": {
+    "en": "Open a product, choose the option and quantity, and press Order on WhatsApp. The message is written for you. Press Send, and our team will reply to confirm.",
+    "mr": "उत्पादन उघडा, पर्याय आणि संख्या निवडा आणि \"व्हॉट्सॲपवर ऑर्डर करा\" दाबा. संदेश आपोआप तयार होतो. तो पाठवा, आमची टीम उत्तर देऊन ऑर्डर निश्चित करेल."
+   }
+  },
+  {
+   "topic": "orders",
+   "question": {
+    "en": "Is my order confirmed when I send the message?",
+    "mr": "संदेश पाठवल्यावर ऑर्डर निश्चित होते का?"
+   },
+   "answer": {
+    "en": "Not yet. It is confirmed when our team replies with the price, stock and delivery.",
+    "mr": "लगेच नाही. दर, उपलब्धता आणि डिलिव्हरी कळवून आमची टीम उत्तर देते, तेव्हा ऑर्डर निश्चित होते."
+   }
+  },
+  {
+   "topic": "orders",
+   "question": {
+    "en": "Do I need an account?",
+    "mr": "खाते उघडावे लागते का?"
+   },
+   "answer": {
+    "en": "No. You can look, ask and order without an account.",
+    "mr": "नाही. खाते न उघडता तुम्ही पाहू, विचारू आणि ऑर्डर देऊ शकता."
+   }
+  },
+  {
+   "topic": "orders",
+   "question": {
+    "en": "Do you supply shops and hotels?",
+    "mr": "दुकाने आणि हॉटेलांना पुरवठा करता का?"
+   },
+   "answer": {
+    "en": "Send a bulk order enquiry with the quantity and how often you need it, and we will tell you what we can supply.",
+    "mr": "किती आणि किती वेळा लागेल ते लिहून मोठ्या ऑर्डरची चौकशी पाठवा. आम्ही किती पुरवठा करू शकतो ते कळवू."
+   }
+  },
+  {
+   "topic": "eggs",
+   "question": {
+    "en": "How should I store eggs?",
+    "mr": "अंडी कशी साठवावीत?"
+   },
+   "answer": {
+    "en": "Keep them in the fridge, in their carton and away from the door. Do not wash them before storing.",
+    "mr": "खोक्यातच, फ्रिजच्या दारापासून दूर ठेवा. साठवण्याआधी धुऊ नका."
+   }
+  },
+  {
+   "topic": "eggs",
+   "question": {
+    "en": "Are Gavran eggs always more nutritious?",
+    "mr": "गावरान अंडी नेहमीच जास्त पौष्टिक असतात का?"
+   },
+   "answer": {
+    "en": "Not always. It depends on the breed, the feed and how the hens are kept. The colour of the shell does not tell you.",
+    "mr": "नेहमीच नाही. ते कोंबडीची जात, खाद्य आणि पालनपद्धतीवर अवलंबून असते. कवचाच्या रंगावरून ते समजत नाही."
+   }
+  },
+  {
+   "topic": "chicks",
+   "question": {
+    "en": "Which age should I buy?",
+    "mr": "कोणत्या वयाची पिल्ले घ्यावीत?"
+   },
+   "answer": {
+    "en": "Day-old chicks cost least but need a warm brooder and close care. Month-old chicks cost more and settle more easily.",
+    "mr": "एक दिवसाची पिल्ले स्वस्त असतात, पण त्यांना उबदार ब्रूडर आणि जास्त काळजी लागते. एक महिन्याची पिल्ले महाग असतात, पण लवकर रुळतात."
+   }
+  },
+  {
+   "topic": "chicks",
+   "question": {
+    "en": "What should be ready before chicks arrive?",
+    "mr": "पिल्ले येण्याआधी काय तयार ठेवावे?"
+   },
+   "answer": {
+    "en": "A clean, dry, draught-free space, a heat source for young chicks, fresh litter, drinkers with clean water and the right feed for their age.",
+    "mr": "स्वच्छ, कोरडी आणि वारा न लागणारी जागा, लहान पिल्लांसाठी ऊब, नवीन लिटर, स्वच्छ पाण्याची भांडी आणि वयानुसार योग्य खाद्य."
+   }
+  },
+  {
+   "topic": "training",
+   "question": {
+    "en": "When is the next training?",
+    "mr": "पुढचे प्रशिक्षण कधी आहे?"
+   },
+   "answer": {
+    "en": "Dates are not fixed yet. Send an enquiry and we will tell you when a session is planned.",
+    "mr": "तारखा अजून ठरलेल्या नाहीत. चौकशी पाठवा, सत्र ठरल्यावर आम्ही कळवू."
+   }
+  }
+ ],
+ "gallery_categories": [
+  {
+   "slug": "farm",
+   "name": {
+    "en": "Farm",
+    "mr": "फार्म"
+   }
+  },
+  {
+   "slug": "birds",
+   "name": {
+    "en": "Gavran birds",
+    "mr": "गावरान कोंबड्या"
+   }
+  },
+  {
+   "slug": "chicks",
+   "name": {
+    "en": "Chicks",
+    "mr": "पिल्ले"
+   }
+  },
+  {
+   "slug": "eggs",
+   "name": {
+    "en": "Eggs",
+    "mr": "अंडी"
+   }
+  },
+  {
+   "slug": "work",
+   "name": {
+    "en": "Feeding and daily work",
+    "mr": "खाद्य आणि रोजचे काम"
+   }
+  }
+ ],
+ "products": [
+  {
+   "slug": "gavran-chicken",
+   "category": {
+    "slug": "gavran-chicken",
+    "name": {
+     "en": "Gavran chicken",
+     "mr": "गावरान चिकन"
+    }
+   },
+   "name": {
+    "en": "Gavran chicken",
+    "mr": "गावरान चिकन"
+   },
+   "short_description": {
+    "en": "Country chicken sold by weight.",
+    "mr": "वजनाप्रमाणे मिळणारे गावरान चिकन."
+   },
+   "description": {
+    "en": "Choose 1 kg or 2 kg and send the order on WhatsApp. Our team will call or message to agree the day, the place and how you would like it cut.",
+    "mr": "१ किलो किंवा २ किलो निवडा आणि व्हॉट्सॲपवर ऑर्डर पाठवा. दिवस, ठिकाण आणि कटिंग कसे हवे ते ठरवण्यासाठी आमची टीम तुमच्याशी संपर्क करेल."
+   },
+   "specifications": [
+    {
+     "label": {
+      "en": "Weight shown is",
+      "mr": "दाखवलेले वजन"
+     },
+     "value": {
+      "en": "Cleaned weight (test)",
+      "mr": "साफ केलेले वजन (चाचणी)"
+     }
+    },
+    {
+     "label": {
+      "en": "Cutting",
+      "mr": "कटिंग"
+     },
+     "value": {
+      "en": "Tell us when you order",
+      "mr": "ऑर्डर देताना सांगा"
+     }
+    },
+    {
+     "label": {
+      "en": "Storage",
+      "mr": "साठवण"
+     },
+     "value": {
+      "en": "Keep in the fridge and cook soon, or freeze",
+      "mr": "फ्रिजमध्ये ठेवा आणि लवकर शिजवा, किंवा फ्रीझ करा"
+     }
+    }
+   ],
+   "is_featured": true,
+   "variants": [
+    {
+     "id": "16380b8b-dc5d-4ffd-ab48-4e88beafbac7",
+     "label": {
+      "en": "1 kg",
+      "mr": "१ किलो"
+     },
+     "unit": "kg",
+     "unit_quantity": "1.00",
+     "price": "699.00",
+     "compare_at_price": null,
+     "availability": "in_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    },
+    {
+     "id": "e8e51f3a-40ce-4737-a643-770b3d3067e3",
+     "label": {
+      "en": "2 kg",
+      "mr": "२ किलो"
+     },
+     "unit": "kg",
+     "unit_quantity": "2.00",
+     "price": "1299.00",
+     "compare_at_price": null,
+     "availability": "in_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    }
+   ],
+   "images": [
+    {
+     "public_id": "stand-in/rooster-dark",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "A dark red cock standing on bare earth",
+      "mr": "मातीवर उभा असलेला गडद लाल कोंबडा"
+     },
+     "is_stand_in": true,
+     "is_primary": true
+    },
+    {
+     "public_id": "stand-in/rooster-side",
+     "width": 1024,
+     "height": 685,
+     "alt_text": {
+      "en": "A cock with a long black tail, seen from the side",
+      "mr": "लांब काळी शेपटी असलेला कोंबडा"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/rooster-golden",
+     "width": 1024,
+     "height": 683,
+     "alt_text": {
+      "en": "A golden-brown cock with a green tail",
+      "mr": "हिरव्या शेपटीचा सोनेरी तपकिरी कोंबडा"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/chicken-curry",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "A pot of chicken curry",
+      "mr": "चिकन रस्सा भरलेले भांडे"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    }
+   ]
+  },
+  {
+   "slug": "gavran-eggs",
+   "category": {
+    "slug": "gavran-eggs",
+    "name": {
+     "en": "Gavran eggs",
+     "mr": "गावरान अंडी"
+    }
+   },
+   "name": {
+    "en": "Gavran eggs",
+    "mr": "गावरान अंडी"
+   },
+   "short_description": {
+    "en": "Country eggs in three pack sizes.",
+    "mr": "तीन प्रकारच्या पॅकमध्ये गावरान अंडी."
+   },
+   "description": {
+    "en": "Choose a pack of 6, 12 or 30. Shell colour and size vary from hen to hen, so eggs in one pack may look a little different from each other.",
+    "mr": "६, १२ किंवा ३० अंड्यांचा पॅक निवडा. प्रत्येक कोंबडीच्या अंड्याचा रंग आणि आकार थोडा वेगळा असतो, त्यामुळे एका पॅकमधील अंडी थोडी वेगळी दिसू शकतात."
+   },
+   "specifications": [
+    {
+     "label": {
+      "en": "Pack sizes",
+      "mr": "पॅक"
+     },
+     "value": {
+      "en": "6, 12 or 30 eggs",
+      "mr": "६, १२ किंवा ३० अंडी"
+     }
+    },
+    {
+     "label": {
+      "en": "Storage",
+      "mr": "साठवण"
+     },
+     "value": {
+      "en": "Keep in the fridge, unwashed, in the carton",
+      "mr": "न धुता, खोक्यातच फ्रिजमध्ये ठेवा"
+     }
+    },
+    {
+     "label": {
+      "en": "Laying date on pack",
+      "mr": "पॅकवर अंडी दिल्याची तारीख"
+     },
+     "value": {
+      "en": "Yes (test)",
+      "mr": "होय (चाचणी)"
+     }
+    }
+   ],
+   "is_featured": true,
+   "variants": [
+    {
+     "id": "7bfc6d7d-0e4a-443d-a422-564c2e8cf68d",
+     "label": {
+      "en": "Pack of 6",
+      "mr": "६ अंड्यांचा पॅक"
+     },
+     "unit": "pack",
+     "unit_quantity": "6.00",
+     "price": "100.00",
+     "compare_at_price": null,
+     "availability": "in_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    },
+    {
+     "id": "ab71a257-35c5-4604-b808-e0961a18e3e8",
+     "label": {
+      "en": "Pack of 12",
+      "mr": "१२ अंड्यांचा पॅक"
+     },
+     "unit": "pack",
+     "unit_quantity": "12.00",
+     "price": "200.00",
+     "compare_at_price": null,
+     "availability": "in_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    },
+    {
+     "id": "8635473b-ae57-406d-86a2-806a09d59181",
+     "label": {
+      "en": "Pack of 30",
+      "mr": "३० अंड्यांचा पॅक"
+     },
+     "unit": "pack",
+     "unit_quantity": "30.00",
+     "price": "450.00",
+     "compare_at_price": null,
+     "availability": "in_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    }
+   ],
+   "images": [
+    {
+     "public_id": "stand-in/eggs-straw",
+     "width": 1024,
+     "height": 683,
+     "alt_text": {
+      "en": "Brown eggs lying in straw",
+      "mr": "पेंढ्यावर ठेवलेली तपकिरी अंडी"
+     },
+     "is_stand_in": true,
+     "is_primary": true
+    },
+    {
+     "public_id": "stand-in/eggs-carton",
+     "width": 1024,
+     "height": 683,
+     "alt_text": {
+      "en": "Brown and white eggs in a carton",
+      "mr": "खोक्यात ठेवलेली तपकिरी आणि पांढरी अंडी"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/eggs-tray",
+     "width": 1024,
+     "height": 766,
+     "alt_text": {
+      "en": "Rows of brown eggs in a blue tray",
+      "mr": "निळ्या ट्रेमध्ये ओळीने ठेवलेली अंडी"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/eggs-basket",
+     "width": 1024,
+     "height": 683,
+     "alt_text": {
+      "en": "A cane basket full of brown eggs",
+      "mr": "वेताच्या टोपलीत भरलेली तपकिरी अंडी"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/eggs-table-basket",
+     "width": 1024,
+     "height": 769,
+     "alt_text": {
+      "en": "Brown eggs in a basket on a table",
+      "mr": "टेबलावरील टोपलीत तपकिरी अंडी"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/eggs-boiled",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "A boiled egg cut in half",
+      "mr": "अर्धे कापलेले उकडलेले अंडे"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    }
+   ]
+  },
+  {
+   "slug": "day-old-gavran-chicks",
+   "category": {
+    "slug": "gavran-chicks",
+    "name": {
+     "en": "Gavran chicks",
+     "mr": "गावरान पिल्ले"
+    }
+   },
+   "name": {
+    "en": "1-day-old Gavran chicks",
+    "mr": "१ दिवसाची गावरान पिल्ले"
+   },
+   "short_description": {
+    "en": "For farmers with a warm brooder ready.",
+    "mr": "उबदार ब्रूडर तयार असलेल्या शेतकऱ्यांसाठी."
+   },
+   "description": {
+    "en": "Day-old chicks need steady warmth, clean water and starter feed from the first hour. Have the brooder warm before they arrive.",
+    "mr": "एक दिवसाच्या पिल्लांना पहिल्या तासापासून सतत ऊब, स्वच्छ पाणी आणि स्टार्टर खाद्य लागते. पिल्ले येण्याआधी ब्रूडर गरम करून ठेवा."
+   },
+   "specifications": [
+    {
+     "label": {
+      "en": "Age when sold",
+      "mr": "विक्रीच्या वेळी वय"
+     },
+     "value": {
+      "en": "1 day old",
+      "mr": "१ दिवस"
+     }
+    },
+    {
+     "label": {
+      "en": "Smallest order",
+      "mr": "किमान ऑर्डर"
+     },
+     "value": {
+      "en": "25 chicks (test)",
+      "mr": "२५ पिल्ले (चाचणी)"
+     }
+    },
+    {
+     "label": {
+      "en": "Vaccination",
+      "mr": "लसीकरण"
+     },
+     "value": {
+      "en": "Ask us before you order",
+      "mr": "ऑर्डर देण्याआधी विचारा"
+     }
+    },
+    {
+     "label": {
+      "en": "Transport",
+      "mr": "वाहतूक"
+     },
+     "value": {
+      "en": "Ventilated boxes (test)",
+      "mr": "हवेशीर खोके (चाचणी)"
+     }
+    }
+   ],
+   "is_featured": true,
+   "variants": [
+    {
+     "id": "12eb9dfa-d37f-468b-b0ee-d15036177a51",
+     "label": {
+      "en": "1 day old",
+      "mr": "१ दिवस"
+     },
+     "unit": "bird",
+     "unit_quantity": "1.00",
+     "price": "60.00",
+     "compare_at_price": null,
+     "availability": "in_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    }
+   ],
+   "images": [
+    {
+     "public_id": "stand-in/chick-day-old",
+     "width": 758,
+     "height": 1024,
+     "alt_text": {
+      "en": "Close view of a pale yellow chick",
+      "mr": "फिकट पिवळ्या पिल्लाचा जवळून घेतलेला फोटो"
+     },
+     "is_stand_in": true,
+     "is_primary": true
+    },
+    {
+     "public_id": "stand-in/chicks-crates",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "Day-old chicks in ventilated transport boxes",
+      "mr": "हवेशीर खोक्यांमध्ये एक दिवसाची पिल्ले"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/chick-in-hand",
+     "width": 1024,
+     "height": 683,
+     "alt_text": {
+      "en": "A yellow chick held gently in one hand",
+      "mr": "हातात अलगद धरलेले पिवळे पिल्लू"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/chicks-white",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "White chicks with their mother",
+      "mr": "आईसोबत पांढरी पिल्ले"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    }
+   ]
+  },
+  {
+   "slug": "15-day-old-gavran-chicks",
+   "category": {
+    "slug": "gavran-chicks",
+    "name": {
+     "en": "Gavran chicks",
+     "mr": "गावरान पिल्ले"
+    }
+   },
+   "name": {
+    "en": "15-day-old Gavran chicks",
+    "mr": "१५ दिवसांची गावरान पिल्ले"
+   },
+   "short_description": {
+    "en": "Past the first two weeks, with feathers coming in.",
+    "mr": "पहिले दोन आठवडे पूर्ण झालेली, पिसे येऊ लागलेली."
+   },
+   "description": {
+    "en": "At this age chicks are growing their first feathers. They still need protection from cold and draughts, above all at night.",
+    "mr": "या वयात पिल्लांना पहिली पिसे येतात. तरीही थंडी आणि वाऱ्यापासून, विशेषतः रात्री, संरक्षण लागते."
+   },
+   "specifications": [
+    {
+     "label": {
+      "en": "Age when sold",
+      "mr": "विक्रीच्या वेळी वय"
+     },
+     "value": {
+      "en": "15 days old",
+      "mr": "१५ दिवस"
+     }
+    },
+    {
+     "label": {
+      "en": "Smallest order",
+      "mr": "किमान ऑर्डर"
+     },
+     "value": {
+      "en": "25 chicks (test)",
+      "mr": "२५ पिल्ले (चाचणी)"
+     }
+    },
+    {
+     "label": {
+      "en": "Vaccination",
+      "mr": "लसीकरण"
+     },
+     "value": {
+      "en": "Ask us before you order",
+      "mr": "ऑर्डर देण्याआधी विचारा"
+     }
+    },
+    {
+     "label": {
+      "en": "Transport",
+      "mr": "वाहतूक"
+     },
+     "value": {
+      "en": "Ventilated boxes (test)",
+      "mr": "हवेशीर खोके (चाचणी)"
+     }
+    }
+   ],
+   "is_featured": true,
+   "variants": [
+    {
+     "id": "d50d1ece-093b-415c-b70e-7f23981f258b",
+     "label": {
+      "en": "15 days old",
+      "mr": "१५ दिवस"
+     },
+     "unit": "bird",
+     "unit_quantity": "1.00",
+     "price": "100.00",
+     "compare_at_price": null,
+     "availability": "in_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    }
+   ],
+   "images": [
+    {
+     "public_id": "stand-in/chicks-two-weeks",
+     "width": 1024,
+     "height": 681,
+     "alt_text": {
+      "en": "Two young chicks with their first wing feathers",
+      "mr": "पंखांची पहिली पिसे आलेली दोन पिल्ले"
+     },
+     "is_stand_in": true,
+     "is_primary": true
+    },
+    {
+     "public_id": "stand-in/chicks-feeder",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "Chicks resting beside a feeder and drinker",
+      "mr": "खाद्य आणि पाण्याच्या भांड्याजवळ बसलेली पिल्ले"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/chicks-eating",
+     "width": 1024,
+     "height": 683,
+     "alt_text": {
+      "en": "Black and yellow chicks beside a bowl of food",
+      "mr": "खाद्याच्या भांड्याजवळ काळी-पिवळी पिल्ले"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    }
+   ]
+  },
+  {
+   "slug": "month-old-gavran-chicks",
+   "category": {
+    "slug": "gavran-chicks",
+    "name": {
+     "en": "Gavran chicks",
+     "mr": "गावरान पिल्ले"
+    }
+   },
+   "name": {
+    "en": "1-month-old Gavran chicks",
+    "mr": "१ महिन्याची गावरान पिल्ले"
+   },
+   "short_description": {
+    "en": "Older chicks for farmers without a brooder.",
+    "mr": "ब्रूडर नसलेल्या शेतकऱ्यांसाठी मोठी पिल्ले."
+   },
+   "description": {
+    "en": "Month-old birds are feathered and easier to settle. Keep them apart from older birds at first and change their feed slowly.",
+    "mr": "एक महिन्याच्या पिल्लांना पिसे आलेली असतात आणि ती लवकर रुळतात. सुरुवातीला त्यांना मोठ्या कोंबड्यांपासून वेगळे ठेवा आणि खाद्य हळूहळू बदला."
+   },
+   "specifications": [
+    {
+     "label": {
+      "en": "Age when sold",
+      "mr": "विक्रीच्या वेळी वय"
+     },
+     "value": {
+      "en": "1 month old",
+      "mr": "१ महिना"
+     }
+    },
+    {
+     "label": {
+      "en": "Smallest order",
+      "mr": "किमान ऑर्डर"
+     },
+     "value": {
+      "en": "25 chicks (test)",
+      "mr": "२५ पिल्ले (चाचणी)"
+     }
+    },
+    {
+     "label": {
+      "en": "Vaccination",
+      "mr": "लसीकरण"
+     },
+     "value": {
+      "en": "Ask us before you order",
+      "mr": "ऑर्डर देण्याआधी विचारा"
+     }
+    },
+    {
+     "label": {
+      "en": "Transport",
+      "mr": "वाहतूक"
+     },
+     "value": {
+      "en": "Ventilated boxes (test)",
+      "mr": "हवेशीर खोके (चाचणी)"
+     }
+    }
+   ],
+   "is_featured": true,
+   "variants": [
+    {
+     "id": "ebe78945-713d-48e8-bbc7-4c420a4cf381",
+     "label": {
+      "en": "1 month old",
+      "mr": "१ महिना"
+     },
+     "unit": "bird",
+     "unit_quantity": "1.00",
+     "price": "150.00",
+     "compare_at_price": null,
+     "availability": "in_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    }
+   ],
+   "images": [
+    {
+     "public_id": "stand-in/chicks-month-old",
+     "width": 1024,
+     "height": 683,
+     "alt_text": {
+      "en": "Young dark-feathered birds around a drinker",
+      "mr": "पाण्याच्या भांड्याजवळ गडद पिसांची लहान पिल्ले"
+     },
+     "is_stand_in": true,
+     "is_primary": true
+    },
+    {
+     "public_id": "stand-in/flock-shed",
+     "width": 1024,
+     "height": 684,
+     "alt_text": {
+      "en": "A cock and three hens in a yard",
+      "mr": "अंगणात एक कोंबडा आणि तीन कोंबड्या"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    }
+   ]
+  },
+  {
+   "slug": "grown-gavran-hens",
+   "category": {
+    "slug": "other-farm-products",
+    "name": {
+     "en": "Other farm products",
+     "mr": "इतर उत्पादने"
+    }
+   },
+   "name": {
+    "en": "Grown Gavran hens (test)",
+    "mr": "मोठ्या गावरान कोंबड्या (चाचणी)"
+   },
+   "short_description": {
+    "en": "For a small home flock.",
+    "mr": "घरगुती पाळणीसाठी."
+   },
+   "description": {
+    "en": "Test text. Sample product to show how live birds look in the shop. Price and stock are not real.",
+    "mr": "चाचणी मजकूर. दुकानात जिवंत कोंबड्या कशा दिसतील हे दाखवण्यासाठी नमुना उत्पादन. दर आणि साठा खरा नाही."
+   },
+   "specifications": [
+    {
+     "label": {
+      "en": "Age",
+      "mr": "वय"
+     },
+     "value": {
+      "en": "About 5 months (test)",
+      "mr": "सुमारे ५ महिने (चाचणी)"
+     }
+    },
+    {
+     "label": {
+      "en": "Pick-up",
+      "mr": "घेऊन जाणे"
+     },
+     "value": {
+      "en": "From the farm (test)",
+      "mr": "फार्मवरून (चाचणी)"
+     }
+    }
+   ],
+   "is_featured": false,
+   "variants": [
+    {
+     "id": "8be08975-eac6-4797-af75-3e4250e2807b",
+     "label": {
+      "en": "1 hen",
+      "mr": "१ कोंबडी"
+     },
+     "unit": "bird",
+     "unit_quantity": "1.00",
+     "price": "550.00",
+     "compare_at_price": null,
+     "availability": "limited",
+     "min_quantity": 1,
+     "max_quantity": null
+    },
+    {
+     "id": "c15f39f7-a98a-443a-92f4-beda46d446b9",
+     "label": {
+      "en": "5 hens",
+      "mr": "५ कोंबड्या"
+     },
+     "unit": "bird",
+     "unit_quantity": "5.00",
+     "price": "2600.00",
+     "compare_at_price": null,
+     "availability": "limited",
+     "min_quantity": 1,
+     "max_quantity": null
+    }
+   ],
+   "images": [
+    {
+     "public_id": "stand-in/hens-grass",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "Red-brown hens walking on green grass",
+      "mr": "हिरव्या गवतावर फिरणाऱ्या तांबूस कोंबड्या"
+     },
+     "is_stand_in": true,
+     "is_primary": true
+    },
+    {
+     "public_id": "stand-in/hen-golden",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "A golden hen standing on a stone wall",
+      "mr": "दगडी भिंतीवर उभी सोनेरी कोंबडी"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    },
+    {
+     "public_id": "stand-in/hens-three",
+     "width": 1024,
+     "height": 683,
+     "alt_text": {
+      "en": "Three black hens on open ground",
+      "mr": "मोकळ्या जागेत तीन काळ्या कोंबड्या"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    }
+   ]
+  },
+  {
+   "slug": "mixed-grain-feed",
+   "category": {
+    "slug": "other-farm-products",
+    "name": {
+     "en": "Other farm products",
+     "mr": "इतर उत्पादने"
+    }
+   },
+   "name": {
+    "en": "Mixed grain feed (test)",
+    "mr": "मिश्र धान्य खाद्य (चाचणी)"
+   },
+   "short_description": {
+    "en": "Feed for grown birds.",
+    "mr": "मोठ्या पक्ष्यांसाठी खाद्य."
+   },
+   "description": {
+    "en": "Test text. Sample product to show how bags of feed look in the shop. Price and stock are not real.",
+    "mr": "चाचणी मजकूर. दुकानात खाद्याच्या पिशव्या कशा दिसतील हे दाखवण्यासाठी नमुना उत्पादन. दर आणि साठा खरा नाही."
+   },
+   "specifications": [
+    {
+     "label": {
+      "en": "For",
+      "mr": "कोणासाठी"
+     },
+     "value": {
+      "en": "Grown birds (test)",
+      "mr": "मोठे पक्षी (चाचणी)"
+     }
+    },
+    {
+     "label": {
+      "en": "Storage",
+      "mr": "साठवण"
+     },
+     "value": {
+      "en": "Keep dry and closed",
+      "mr": "कोरड्या जागी, बंद ठेवा"
+     }
+    }
+   ],
+   "is_featured": false,
+   "variants": [
+    {
+     "id": "a1f14cb8-7a32-4ee1-8585-2b84b8ce3ecf",
+     "label": {
+      "en": "5 kg bag",
+      "mr": "५ किलो पिशवी"
+     },
+     "unit": "kg",
+     "unit_quantity": "5.00",
+     "price": "190.00",
+     "compare_at_price": null,
+     "availability": "in_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    },
+    {
+     "id": "7778fd55-b496-4100-9daa-d159bba21bc4",
+     "label": {
+      "en": "25 kg bag",
+      "mr": "२५ किलो पिशवी"
+     },
+     "unit": "kg",
+     "unit_quantity": "25.00",
+     "price": "875.00",
+     "compare_at_price": null,
+     "availability": "out_of_stock",
+     "min_quantity": 1,
+     "max_quantity": null
+    }
+   ],
+   "images": [
+    {
+     "public_id": "stand-in/feed-grain",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "Dry grain seen from above",
+      "mr": "वरून दिसणारे कोरडे धान्य"
+     },
+     "is_stand_in": true,
+     "is_primary": true
+    },
+    {
+     "public_id": "stand-in/maize-cob",
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "A ripe maize cob on the plant",
+      "mr": "झाडावरील पिकलेले मक्याचे कणीस"
+     },
+     "is_stand_in": true,
+     "is_primary": false
+    }
+   ]
+  },
+  {
+   "slug": "farm-compost",
+   "category": {
+    "slug": "other-farm-products",
+    "name": {
+     "en": "Other farm products",
+     "mr": "इतर उत्पादने"
+    }
+   },
+   "name": {
+    "en": "Farm compost (test)",
+    "mr": "फार्मचे खत (चाचणी)"
+   },
+   "short_description": {
+    "en": "For gardens and fields.",
+    "mr": "बाग आणि शेतासाठी."
+   },
+   "description": {
+    "en": "Test text. Sample product to show an item without a price. Customers are asked to send an enquiry.",
+    "mr": "चाचणी मजकूर. दर नसलेले उत्पादन कसे दिसते हे दाखवण्यासाठी नमुना. ग्राहकाला चौकशी करण्यास सांगितले जाते."
+   },
+   "specifications": [
+    {
+     "label": {
+      "en": "Bag size",
+      "mr": "पिशवी"
+     },
+     "value": {
+      "en": "25 kg (test)",
+      "mr": "२५ किलो (चाचणी)"
+     }
+    }
+   ],
+   "is_featured": false,
+   "variants": [
+    {
+     "id": "a1d8bdca-68e1-48ad-9188-5e6581820890",
+     "label": {
+      "en": "25 kg bag",
+      "mr": "२५ किलो पिशवी"
+     },
+     "unit": "kg",
+     "unit_quantity": "25.00",
+     "price": null,
+     "compare_at_price": null,
+     "availability": "on_request",
+     "min_quantity": 1,
+     "max_quantity": null
+    }
+   ],
+   "images": [
+    {
+     "public_id": "stand-in/compost-heap",
+     "width": 1024,
+     "height": 683,
+     "alt_text": {
+      "en": "A heap of dark compost with earthworms",
+      "mr": "गांडुळांसह काळ्या खताचा ढीग"
+     },
+     "is_stand_in": true,
+     "is_primary": true
+    }
+   ]
+  }
+ ],
+ "gallery": [
+  {
+   "public_id": "stand-in/rooster-field",
+   "width": 819,
+   "height": 1024,
+   "alt_text": {
+    "en": "A cock in a field in evening light",
+    "mr": "संध्याकाळच्या प्रकाशात शेतातील कोंबडा"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "birds",
+    "name": {
+     "en": "Gavran birds",
+     "mr": "गावरान कोंबड्या"
+    }
+   },
+   "caption": {
+    "en": "A cock in a field in evening light",
+    "mr": "संध्याकाळच्या प्रकाशात शेतातील कोंबडा"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/hen-and-chicks",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "A hen leading her chicks across green grass",
+    "mr": "हिरव्या गवतावरून पिल्लांना घेऊन चालणारी कोंबडी"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "chicks",
+    "name": {
+     "en": "Chicks",
+     "mr": "पिल्ले"
+    }
+   },
+   "caption": {
+    "en": "A hen leading her chicks across green grass",
+    "mr": "हिरव्या गवतावरून पिल्लांना घेऊन चालणारी कोंबडी"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/eggs-basket",
+   "width": 1024,
+   "height": 683,
+   "alt_text": {
+    "en": "A cane basket full of brown eggs",
+    "mr": "वेताच्या टोपलीत भरलेली तपकिरी अंडी"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "eggs",
+    "name": {
+     "en": "Eggs",
+     "mr": "अंडी"
+    }
+   },
+   "caption": {
+    "en": "A cane basket full of brown eggs",
+    "mr": "वेताच्या टोपलीत भरलेली तपकिरी अंडी"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/flock-outdoors",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "A flock of brown hens on open ground",
+    "mr": "मोकळ्या जागेतील तपकिरी कोंबड्यांचा कळप"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "farm",
+    "name": {
+     "en": "Farm",
+     "mr": "फार्म"
+    }
+   },
+   "caption": {
+    "en": "A flock of brown hens on open ground",
+    "mr": "मोकळ्या जागेतील तपकिरी कोंबड्यांचा कळप"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/chick-day-old",
+   "width": 758,
+   "height": 1024,
+   "alt_text": {
+    "en": "Close view of a pale yellow chick",
+    "mr": "फिकट पिवळ्या पिल्लाचा जवळून घेतलेला फोटो"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "chicks",
+    "name": {
+     "en": "Chicks",
+     "mr": "पिल्ले"
+    }
+   },
+   "caption": {
+    "en": "Close view of a pale yellow chick",
+    "mr": "फिकट पिवळ्या पिल्लाचा जवळून घेतलेला फोटो"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/rooster-side",
+   "width": 1024,
+   "height": 685,
+   "alt_text": {
+    "en": "A cock with a long black tail, seen from the side",
+    "mr": "लांब काळी शेपटी असलेला कोंबडा"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "birds",
+    "name": {
+     "en": "Gavran birds",
+     "mr": "गावरान कोंबड्या"
+    }
+   },
+   "caption": {
+    "en": "A cock with a long black tail, seen from the side",
+    "mr": "लांब काळी शेपटी असलेला कोंबडा"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/flock-feeding",
+   "width": 1024,
+   "height": 684,
+   "alt_text": {
+    "en": "Hens gathered around a feed bowl",
+    "mr": "खाद्याच्या भांड्याभोवती जमलेल्या कोंबड्या"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "work",
+    "name": {
+     "en": "Feeding and daily work",
+     "mr": "खाद्य आणि रोजचे काम"
+    }
+   },
+   "caption": {
+    "en": "Hens gathered around a feed bowl",
+    "mr": "खाद्याच्या भांड्याभोवती जमलेल्या कोंबड्या"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/eggs-nest",
+   "width": 1024,
+   "height": 681,
+   "alt_text": {
+    "en": "Eggs in a straw-lined nest box",
+    "mr": "पेंढा घातलेल्या खुराड्यातील अंडी"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "eggs",
+    "name": {
+     "en": "Eggs",
+     "mr": "अंडी"
+    }
+   },
+   "caption": {
+    "en": "Eggs in a straw-lined nest box",
+    "mr": "पेंढा घातलेल्या खुराड्यातील अंडी"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/chicks-feeder",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "Chicks resting beside a feeder and drinker",
+    "mr": "खाद्य आणि पाण्याच्या भांड्याजवळ बसलेली पिल्ले"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "chicks",
+    "name": {
+     "en": "Chicks",
+     "mr": "पिल्ले"
+    }
+   },
+   "caption": {
+    "en": "Chicks resting beside a feeder and drinker",
+    "mr": "खाद्य आणि पाण्याच्या भांड्याजवळ बसलेली पिल्ले"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/rooster-portrait",
+   "width": 1024,
+   "height": 656,
+   "alt_text": {
+    "en": "Close view of a red-brown cock",
+    "mr": "तांबूस कोंबड्याचा जवळून घेतलेला फोटो"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "birds",
+    "name": {
+     "en": "Gavran birds",
+     "mr": "गावरान कोंबड्या"
+    }
+   },
+   "caption": {
+    "en": "Close view of a red-brown cock",
+    "mr": "तांबूस कोंबड्याचा जवळून घेतलेला फोटो"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/poultry-shed",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "An open-sided poultry shed full of birds",
+    "mr": "कोंबड्यांनी भरलेली उघड्या बाजूंची शेड"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "farm",
+    "name": {
+     "en": "Farm",
+     "mr": "फार्म"
+    }
+   },
+   "caption": {
+    "en": "An open-sided poultry shed full of birds",
+    "mr": "कोंबड्यांनी भरलेली उघड्या बाजूंची शेड"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/hen-with-brood",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "A hen walking with small chicks beside her",
+    "mr": "लहान पिल्लांसोबत चालणारी कोंबडी"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "chicks",
+    "name": {
+     "en": "Chicks",
+     "mr": "पिल्ले"
+    }
+   },
+   "caption": {
+    "en": "A hen walking with small chicks beside her",
+    "mr": "लहान पिल्लांसोबत चालणारी कोंबडी"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/eggs-tray",
+   "width": 1024,
+   "height": 766,
+   "alt_text": {
+    "en": "Rows of brown eggs in a blue tray",
+    "mr": "निळ्या ट्रेमध्ये ओळीने ठेवलेली अंडी"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "eggs",
+    "name": {
+     "en": "Eggs",
+     "mr": "अंडी"
+    }
+   },
+   "caption": {
+    "en": "Rows of brown eggs in a blue tray",
+    "mr": "निळ्या ट्रेमध्ये ओळीने ठेवलेली अंडी"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/rooster-and-hen",
+   "width": 1024,
+   "height": 659,
+   "alt_text": {
+    "en": "A cock and a hen on rough ground",
+    "mr": "जमिनीवर एक कोंबडा आणि एक कोंबडी"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "birds",
+    "name": {
+     "en": "Gavran birds",
+     "mr": "गावरान कोंबड्या"
+    }
+   },
+   "caption": {
+    "en": "A cock and a hen on rough ground",
+    "mr": "जमिनीवर एक कोंबडा आणि एक कोंबडी"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/flock-shed",
+   "width": 1024,
+   "height": 684,
+   "alt_text": {
+    "en": "A cock and three hens in a yard",
+    "mr": "अंगणात एक कोंबडा आणि तीन कोंबड्या"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "work",
+    "name": {
+     "en": "Feeding and daily work",
+     "mr": "खाद्य आणि रोजचे काम"
+    }
+   },
+   "caption": {
+    "en": "A cock and three hens in a yard",
+    "mr": "अंगणात एक कोंबडा आणि तीन कोंबड्या"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/chicks-crates",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "Day-old chicks in ventilated transport boxes",
+    "mr": "हवेशीर खोक्यांमध्ये एक दिवसाची पिल्ले"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "chicks",
+    "name": {
+     "en": "Chicks",
+     "mr": "पिल्ले"
+    }
+   },
+   "caption": {
+    "en": "Day-old chicks in ventilated transport boxes",
+    "mr": "हवेशीर खोक्यांमध्ये एक दिवसाची पिल्ले"
+   },
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/hens-grass",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "Red-brown hens walking on green grass",
+    "mr": "हिरव्या गवतावर फिरणाऱ्या तांबूस कोंबड्या"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "birds",
+    "name": {
+     "en": "Gavran birds",
+     "mr": "गावरान कोंबड्या"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/hen-garden",
+   "width": 1024,
+   "height": 682,
+   "alt_text": {
+    "en": "A dark brown hen among flowers",
+    "mr": "फुलांमध्ये उभी असलेली गडद तपकिरी कोंबडी"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "birds",
+    "name": {
+     "en": "Gavran birds",
+     "mr": "गावरान कोंबड्या"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/hens-three",
+   "width": 1024,
+   "height": 683,
+   "alt_text": {
+    "en": "Three black hens on open ground",
+    "mr": "मोकळ्या जागेत तीन काळ्या कोंबड्या"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "birds",
+    "name": {
+     "en": "Gavran birds",
+     "mr": "गावरान कोंबड्या"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/flock-dark",
+   "width": 768,
+   "height": 768,
+   "alt_text": {
+    "en": "A cock and three dark hens on a path",
+    "mr": "वाटेवर एक कोंबडा आणि तीन गडद कोंबड्या"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "birds",
+    "name": {
+     "en": "Gavran birds",
+     "mr": "गावरान कोंबड्या"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/hen-golden",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "A golden hen standing on a stone wall",
+    "mr": "दगडी भिंतीवर उभी सोनेरी कोंबडी"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "birds",
+    "name": {
+     "en": "Gavran birds",
+     "mr": "गावरान कोंबड्या"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/chick-in-hand",
+   "width": 1024,
+   "height": 683,
+   "alt_text": {
+    "en": "A yellow chick held gently in one hand",
+    "mr": "हातात अलगद धरलेले पिवळे पिल्लू"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "chicks",
+    "name": {
+     "en": "Chicks",
+     "mr": "पिल्ले"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/chicks-eating",
+   "width": 1024,
+   "height": 683,
+   "alt_text": {
+    "en": "Black and yellow chicks beside a bowl of food",
+    "mr": "खाद्याच्या भांड्याजवळ काळी-पिवळी पिल्ले"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "chicks",
+    "name": {
+     "en": "Chicks",
+     "mr": "पिल्ले"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/chicks-white",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "White chicks with their mother",
+    "mr": "आईसोबत पांढरी पिल्ले"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "chicks",
+    "name": {
+     "en": "Chicks",
+     "mr": "पिल्ले"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/eggs-table-basket",
+   "width": 1024,
+   "height": 769,
+   "alt_text": {
+    "en": "Brown eggs in a basket on a table",
+    "mr": "टेबलावरील टोपलीत तपकिरी अंडी"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "eggs",
+    "name": {
+     "en": "Eggs",
+     "mr": "अंडी"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/eggs-boiled",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "A boiled egg cut in half",
+    "mr": "अर्धे कापलेले उकडलेले अंडे"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "eggs",
+    "name": {
+     "en": "Eggs",
+     "mr": "अंडी"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/shed-mud",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "Hens on wooden perches in a mud-walled shed",
+    "mr": "मातीच्या भिंतींच्या शेडमध्ये लाकडी मांडणीवर कोंबड्या"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "farm",
+    "name": {
+     "en": "Farm",
+     "mr": "फार्म"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/maize-cob",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "A ripe maize cob on the plant",
+    "mr": "झाडावरील पिकलेले मक्याचे कणीस"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "farm",
+    "name": {
+     "en": "Farm",
+     "mr": "फार्म"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/compost-heap",
+   "width": 1024,
+   "height": 683,
+   "alt_text": {
+    "en": "A heap of dark compost with earthworms",
+    "mr": "गांडुळांसह काळ्या खताचा ढीग"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "farm",
+    "name": {
+     "en": "Farm",
+     "mr": "फार्म"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/hens-pallet",
+   "width": 768,
+   "height": 768,
+   "alt_text": {
+    "en": "Brown hens resting on a wooden platform",
+    "mr": "लाकडी फळ्यांवर बसलेल्या तपकिरी कोंबड्या"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "work",
+    "name": {
+     "en": "Feeding and daily work",
+     "mr": "खाद्य आणि रोजचे काम"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  },
+  {
+   "public_id": "stand-in/feed-grain",
+   "width": 1024,
+   "height": 768,
+   "alt_text": {
+    "en": "Dry grain seen from above",
+    "mr": "वरून दिसणारे कोरडे धान्य"
+   },
+   "is_stand_in": true,
+   "category": {
+    "slug": "work",
+    "name": {
+     "en": "Feeding and daily work",
+     "mr": "खाद्य आणि रोजचे काम"
+    }
+   },
+   "caption": null,
+   "taken_on": null
+  }
+ ],
+ "posts": [
+  {
+   "post_type": "training",
+   "slug": "egg-guide",
+   "title": {
+    "en": "Buying, storing and cooking eggs safely",
+    "mr": "अंडी सुरक्षितपणे निवडणे, साठवणे आणि शिजवणे"
+   },
+   "excerpt": {
+    "en": "What to look for when you buy eggs, how to keep them, and why the float test does not tell you whether an egg is safe.",
+    "mr": "अंडी घेताना काय पहावे, ती कशी ठेवावीत आणि पाण्यात तरंगण्याच्या चाचणीवरून अंडे सुरक्षित आहे की नाही हे का समजत नाही."
+   },
+   "topic": null,
+   "cover": {
+    "public_id": "stand-in/eggs-nest",
+    "width": 1024,
+    "height": 681,
+    "alt_text": {
+     "en": "Eggs in a straw-lined nest box",
+     "mr": "पेंढा घातलेल्या खुराड्यातील अंडी"
+    },
+    "is_stand_in": true
+   },
+   "reviewed_by": "Sample content, not confirmed by the farm",
+   "reviewed_on": "2026-12-29",
+   "published_at": "2026-12-29T08:55:47.893765Z",
+   "body": {
+    "en": "## When you buy\n\n- Choose clean eggs with whole shells.\n- Leave out eggs that are cracked, leaking, mouldy or smell bad.\n- A clean shell can still carry germs such as Salmonella, so storage and cooking matter.\n\n## At home\n\n- Put eggs in the fridge at 4°C or below.\n- Keep them in the carton, on a shelf and not in the door.\n- Do not wash eggs before storing them.\n\n## When you cook\n\n- Cook until the white and the yolk are both firm.\n- Take extra care for young children, pregnant women, older people and anyone who is unwell.\n- Wash your hands after touching raw eggs.\n\n## Common beliefs\n\n- The float test shows an egg is older. It does not show whether it is safe.\n- A small blood spot does not mean the egg is bad.",
+    "mr": "## अंडी घेताना\n\n- स्वच्छ आणि न फुटलेली अंडी निवडा.\n- तडा गेलेली, गळणारी, बुरशी आलेली किंवा वास येणारी अंडी घेऊ नका.\n- स्वच्छ दिसणाऱ्या अंड्यावरही साल्मोनेलासारखे जंतू असू शकतात, म्हणून योग्य साठवण आणि शिजवणे महत्त्वाचे आहे.\n\n## घरी\n\n- अंडी फ्रिजमध्ये 4°C किंवा त्यापेक्षा कमी तापमानात ठेवा.\n- खोक्यातच, दारात न ठेवता कप्प्यावर ठेवा.\n- साठवण्याआधी अंडी धुऊ नका.\n\n## शिजवताना\n\n- पांढरा आणि पिवळा भाग दोन्ही घट्ट होईपर्यंत शिजवा.\n- लहान मुले, गर्भवती महिला, वृद्ध आणि आजारी व्यक्तींसाठी विशेष काळजी घ्या.\n- कच्ची अंडी हाताळल्यावर हात धुवा.\n\n## सामान्य समज\n\n- पाण्यात तरंगणारे अंडे जुने असते. ते सुरक्षित आहे की नाही हे त्यावरून समजत नाही.\n- लहान रक्ताचा ठिपका म्हणजे अंडे खराब आहे असे नाही."
+   }
+  },
+  {
+   "post_type": "training",
+   "slug": "choosing-chicks",
+   "title": {
+    "en": "Choosing healthy chicks",
+    "mr": "निरोगी पिल्लांची निवड"
+   },
+   "excerpt": {
+    "en": "What to look at before you accept a batch.",
+    "mr": "पिल्ले घेण्याआधी काय पहावे."
+   },
+   "topic": null,
+   "cover": {
+    "public_id": "stand-in/chick-in-hand",
+    "width": 1024,
+    "height": 683,
+    "alt_text": {
+     "en": "A yellow chick held gently in one hand",
+     "mr": "हातात अलगद धरलेले पिवळे पिल्लू"
+    },
+    "is_stand_in": true
+   },
+   "reviewed_by": "Sample content, not confirmed by the farm",
+   "reviewed_on": "2026-12-29",
+   "published_at": "2026-12-29T08:55:47.893765Z",
+   "body": {
+    "en": "## Look and listen\n\n- Healthy chicks are alert, dry and steady on their feet.\n- Eyes are bright, and the navel is closed and clean.\n- Loud, constant calling often means chicks are cold or hungry.\n\n## On the day they arrive\n\n- Warm the brooder before they come.\n- Give clean water first, then feed.\n- Count them, and write the number down.\n\n## Before you rely on this\n\n- This is a test guide. A veterinarian has not checked it yet.\n- Ask your local veterinary officer about medicines and vaccination.",
+    "mr": "## पाहा आणि ऐका\n\n- निरोगी पिल्ले चपळ, कोरडी आणि पायांवर स्थिर असतात.\n- डोळे तेजस्वी असतात आणि बेंबी बंद व स्वच्छ असते.\n- सतत मोठ्याने ओरडणे म्हणजे पिल्लांना थंडी किंवा भूक लागली असू शकते.\n\n## पिल्ले येतील त्या दिवशी\n\n- ती येण्याआधी ब्रूडर गरम करा.\n- आधी स्वच्छ पाणी, मग खाद्य द्या.\n- मोजा आणि संख्या लिहून ठेवा.\n\n## यावर अवलंबून राहण्याआधी\n\n- ही चाचणी मार्गदर्शिका आहे. पशुवैद्यकाने ती अजून तपासलेली नाही.\n- औषधे आणि लसीकरणाबद्दल स्थानिक पशुवैद्यकीय अधिकाऱ्यांना विचारा."
+   }
+  },
+  {
+   "post_type": "training",
+   "slug": "preparing-the-shed",
+   "title": {
+    "en": "Preparing the shed",
+    "mr": "शेडची तयारी"
+   },
+   "excerpt": {
+    "en": "A simple list to finish before the chicks arrive.",
+    "mr": "पिल्ले येण्याआधी पूर्ण करायची सोपी यादी."
+   },
+   "topic": null,
+   "cover": {
+    "public_id": "stand-in/shed-mud",
+    "width": 1024,
+    "height": 768,
+    "alt_text": {
+     "en": "Hens on wooden perches in a mud-walled shed",
+     "mr": "मातीच्या भिंतींच्या शेडमध्ये लाकडी मांडणीवर कोंबड्या"
+    },
+    "is_stand_in": true
+   },
+   "reviewed_by": "Sample content, not confirmed by the farm",
+   "reviewed_on": "2026-12-29",
+   "published_at": "2026-12-29T08:55:47.893765Z",
+   "body": {
+    "en": "## The building\n\n- Keep it dry, with fresh air but no cold draught on the birds.\n- Close holes that let in rats, snakes, cats or dogs.\n- Clean, disinfect and dry the floor between batches.\n\n## Floor and warmth\n\n- Spread dry litter, such as rice husk, on the floor.\n- Day-old chicks need about 32 to 35°C under the brooder. Lower it by about 3°C each week.\n- Watch the chicks. If they crowd together they are cold. If they move away and pant they are too hot.\n\n## Before you rely on this\n\n- This is a test guide. A veterinarian has not checked it yet.\n- Ask your local veterinary officer about medicines and vaccination.",
+    "mr": "## शेड\n\n- शेड कोरडी ठेवा. हवा खेळती असावी, पण पक्ष्यांवर थंड वारा नको.\n- उंदीर, साप, मांजर किंवा कुत्रे येतील अशी छिद्रे बंद करा.\n- दोन बॅचमध्ये जमीन स्वच्छ, निर्जंतुक आणि कोरडी करा.\n\n## जमीन आणि ऊब\n\n- जमिनीवर भाताच्या तुसासारखे कोरडे अंथरूण पसरा.\n- एक दिवसाच्या पिल्लांना ब्रूडरखाली सुमारे 32 ते 35°C लागते. दर आठवड्याला सुमारे 3°C कमी करा.\n- पिल्लांकडे लक्ष द्या. एकत्र गर्दी केली तर थंडी वाजते. दूर जाऊन धापा टाकल्या तर उष्णता जास्त आहे.\n\n## यावर अवलंबून राहण्याआधी\n\n- ही चाचणी मार्गदर्शिका आहे. पशुवैद्यकाने ती अजून तपासलेली नाही.\n- औषधे आणि लसीकरणाबद्दल स्थानिक पशुवैद्यकीय अधिकाऱ्यांना विचारा."
+   }
+  },
+  {
+   "post_type": "training",
+   "slug": "feed-and-water",
+   "title": {
+    "en": "Feed and water",
+    "mr": "खाद्य आणि पाणी"
+   },
+   "excerpt": {
+    "en": "Daily habits that prevent many problems.",
+    "mr": "अनेक अडचणी टाळणाऱ्या रोजच्या सवयी."
+   },
+   "topic": null,
+   "cover": {
+    "public_id": "stand-in/chicks-eating",
+    "width": 1024,
+    "height": 683,
+    "alt_text": {
+     "en": "Black and yellow chicks beside a bowl of food",
+     "mr": "खाद्याच्या भांड्याजवळ काळी-पिवळी पिल्ले"
+    },
+    "is_stand_in": true
+   },
+   "reviewed_by": "Sample content, not confirmed by the farm",
+   "reviewed_on": "2026-12-29",
+   "published_at": "2026-12-29T08:55:47.893765Z",
+   "body": {
+    "en": "## Water\n\n- Clean water must be there all day.\n- Wash drinkers every day.\n- In hot weather, add more drinkers and keep them in the shade.\n\n## Feed\n\n- Use feed made for the age of the birds.\n- Store it dry, closed and off the floor.\n- Never give mouldy or wet feed.\n\n## Before you rely on this\n\n- This is a test guide. A veterinarian has not checked it yet.\n- Ask your local veterinary officer about medicines and vaccination.",
+    "mr": "## पाणी\n\n- स्वच्छ पाणी दिवसभर असावे.\n- पाण्याची भांडी रोज धुवा.\n- उन्हाळ्यात जास्त भांडी ठेवा आणि ती सावलीत ठेवा.\n\n## खाद्य\n\n- पक्ष्यांच्या वयानुसार बनवलेले खाद्य वापरा.\n- ते कोरडे, बंद आणि जमिनीपासून वर ठेवा.\n- बुरशी आलेले किंवा ओले खाद्य कधीही देऊ नका.\n\n## यावर अवलंबून राहण्याआधी\n\n- ही चाचणी मार्गदर्शिका आहे. पशुवैद्यकाने ती अजून तपासलेली नाही.\n- औषधे आणि लसीकरणाबद्दल स्थानिक पशुवैद्यकीय अधिकाऱ्यांना विचारा."
+   }
+  },
+  {
+   "post_type": "training",
+   "slug": "keeping-disease-out",
+   "title": {
+    "en": "Keeping disease out",
+    "mr": "रोगांपासून संरक्षण"
+   },
+   "excerpt": {
+    "en": "Cleanliness and distance do most of the work.",
+    "mr": "स्वच्छता आणि अंतर हेच सर्वात महत्त्वाचे."
+   },
+   "topic": null,
+   "cover": {
+    "public_id": "stand-in/hens-pallet",
+    "width": 768,
+    "height": 768,
+    "alt_text": {
+     "en": "Brown hens resting on a wooden platform",
+     "mr": "लाकडी फळ्यांवर बसलेल्या तपकिरी कोंबड्या"
+    },
+    "is_stand_in": true
+   },
+   "reviewed_by": "Sample content, not confirmed by the farm",
+   "reviewed_on": "2026-12-29",
+   "published_at": "2026-12-29T08:55:47.893765Z",
+   "body": {
+    "en": "## Every day\n\n- Wash your hands and use separate footwear in the shed.\n- Look at every bird. Note any that are dull, or stop eating.\n- Remove wet litter.\n\n## New or sick birds\n\n- Keep new birds apart from the flock for at least two weeks.\n- Move a sick bird away, and call the veterinary officer.\n- If many birds die suddenly, touch nothing and report it at once.\n\n## Before you rely on this\n\n- This is a test guide. A veterinarian has not checked it yet.\n- Ask your local veterinary officer about medicines and vaccination.",
+    "mr": "## रोज\n\n- हात धुवा आणि शेडसाठी वेगळी चप्पल वापरा.\n- प्रत्येक पक्षी पाहा. मरगळलेले किंवा खाणे बंद केलेले पक्षी नोंदवा.\n- ओले अंथरूण काढून टाका.\n\n## नवीन किंवा आजारी पक्षी\n\n- नवीन पक्षी किमान दोन आठवडे वेगळे ठेवा.\n- आजारी पक्षी वेगळा करा आणि पशुवैद्यकीय अधिकाऱ्यांना बोलवा.\n- अचानक अनेक पक्षी मेले तर कशालाही हात न लावता लगेच कळवा.\n\n## यावर अवलंबून राहण्याआधी\n\n- ही चाचणी मार्गदर्शिका आहे. पशुवैद्यकाने ती अजून तपासलेली नाही.\n- औषधे आणि लसीकरणाबद्दल स्थानिक पशुवैद्यकीय अधिकाऱ्यांना विचारा."
+   }
+  }
+ ],
+ "pages": {
+  "home": {
+   "hero": {
+    "text": {
+     "en": "See the rates, choose what you need and order on WhatsApp.",
+     "mr": "दर पहा, हवे ते निवडा आणि व्हॉट्सॲपवर ऑर्डर करा."
+    },
+    "image": {
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "A hen leading her chicks across green grass",
+      "mr": "हिरव्या गवतावरून पिल्लांना घेऊन चालणारी कोंबडी"
+     },
+     "public_id": "stand-in/hen-and-chicks",
+     "is_stand_in": true
+    },
+    "title": {
+     "en": "Gavran chicken, eggs and chicks, straight from our farm in Rahuri",
+     "mr": "राहुरीच्या आमच्या फार्मवरून थेट गावरान चिकन, अंडी आणि पिल्ले"
+    }
+   },
+   "intro": {
+    "text": {
+     "en": "We sell Gavran chicken and eggs to homes, shops and hotels, and chicks to farmers who want to raise their own birds. If you are new to poultry, we can help you plan and learn.",
+     "mr": "आम्ही घरे, दुकाने आणि हॉटेलांना गावरान चिकन आणि अंडी देतो आणि स्वतः कोंबड्या पाळू इच्छिणाऱ्या शेतकऱ्यांना पिल्ले देतो. तुम्ही या व्यवसायात नवीन असाल, तर नियोजन आणि शिकण्यासाठी आम्ही मदत करतो."
+    },
+    "title": {
+     "en": "One farm, from the egg to the grown bird",
+     "mr": "एकच फार्म, अंड्यापासून मोठ्या कोंबडीपर्यंत"
+    },
+    "missing": false
+   },
+   "farmers": {
+    "name": {
+     "en": "Help for farmers",
+     "mr": "शेतकऱ्यांसाठी मदत"
+    },
+    "image": {
+     "width": 1024,
+     "height": 684,
+     "alt_text": {
+      "en": "Hens gathered around a feed bowl",
+      "mr": "खाद्याच्या भांड्याभोवती जमलेल्या कोंबड्या"
+     },
+     "public_id": "stand-in/flock-feeding",
+     "is_stand_in": true
+    },
+    "description": {
+     "en": "Training, planning and chick supply.",
+     "mr": "प्रशिक्षण, नियोजन आणि पिल्लांचा पुरवठा."
+    }
+   },
+   "why": {
+    "image": {
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "A flock of brown hens on open ground",
+      "mr": "मोकळ्या जागेतील तपकिरी कोंबड्यांचा कळप"
+     },
+     "public_id": "stand-in/flock-outdoors",
+     "is_stand_in": true
+    },
+    "title": {
+     "en": "Why buy from us",
+     "mr": "आमच्याकडून का घ्यावे"
+    },
+    "points": [
+     {
+      "text": {
+       "en": "Every price is on the site, with the pack size or age beside it.",
+       "mr": "प्रत्येक दर पॅक किंवा वयासह संकेतस्थळावर दिलेला आहे."
+      },
+      "title": {
+       "en": "You see the rate first",
+       "mr": "दर आधीच दिसतो"
+      }
+     },
+     {
+      "text": {
+       "en": "Orders and questions go to our own team on WhatsApp or phone.",
+       "mr": "ऑर्डर आणि प्रश्न व्हॉट्सॲप किंवा फोनवर थेट आमच्या टीमकडे येतात."
+      },
+      "title": {
+       "en": "You talk to the farm",
+       "mr": "थेट फार्मशी बोलणे"
+      }
+     },
+     {
+      "text": {
+       "en": "Chicks at three ages, so you can choose what your shed is ready for.",
+       "mr": "तीन वयोगटांतील पिल्ले, त्यामुळे तुमच्या शेडच्या तयारीनुसार निवड करता येते."
+      },
+      "title": {
+       "en": "Farmers can start small",
+       "mr": "शेतकरी लहान सुरुवात करू शकतात"
+      }
+     }
+    ]
+   },
+   "growth": {
+    "text": {
+     "en": "Farmers can buy at three points along the way.",
+     "mr": "शेतकरी यातील तीन टप्प्यांवर पिल्ले घेऊ शकतात."
+    },
+    "title": {
+     "en": "How a Gavran bird grows",
+     "mr": "गावरान कोंबडी कशी वाढते"
+    },
+    "stages": [
+     {
+      "href": "/products/gavran-eggs",
+      "note": {
+       "en": "About 21 days to hatch",
+       "mr": "पिल्लू येण्यास साधारण २१ दिवस"
+      },
+      "image": {
+       "width": 1024,
+       "height": 681,
+       "alt_text": {
+        "en": "Eggs in a straw-lined nest box",
+        "mr": "पेंढा घातलेल्या खुराड्यातील अंडी"
+       },
+       "public_id": "stand-in/eggs-nest",
+       "is_stand_in": true
+      },
+      "label": {
+       "en": "Egg",
+       "mr": "अंडे"
+      }
+     },
+     {
+      "href": "/products/day-old-gavran-chicks",
+      "note": {
+       "en": "Needs a warm brooder",
+       "mr": "उबदार ब्रूडर लागतो"
+      },
+      "image": {
+       "width": 758,
+       "height": 1024,
+       "alt_text": {
+        "en": "Close view of a pale yellow chick",
+        "mr": "फिकट पिवळ्या पिल्लाचा जवळून घेतलेला फोटो"
+       },
+       "public_id": "stand-in/chick-day-old",
+       "is_stand_in": true
+      },
+      "label": {
+       "en": "1 day",
+       "mr": "१ दिवस"
+      }
+     },
+     {
+      "href": "/products/15-day-old-gavran-chicks",
+      "note": {
+       "en": "First feathers",
+       "mr": "पहिली पिसे"
+      },
+      "image": {
+       "width": 1024,
+       "height": 681,
+       "alt_text": {
+        "en": "Two young chicks with their first wing feathers",
+        "mr": "पंखांची पहिली पिसे आलेली दोन पिल्ले"
+       },
+       "public_id": "stand-in/chicks-two-weeks",
+       "is_stand_in": true
+      },
+      "label": {
+       "en": "15 days",
+       "mr": "१५ दिवस"
+      }
+     },
+     {
+      "href": "/products/month-old-gavran-chicks",
+      "note": {
+       "en": "Feathered and active",
+       "mr": "पिसे आलेली, चपळ"
+      },
+      "image": {
+       "width": 1024,
+       "height": 683,
+       "alt_text": {
+        "en": "Young dark-feathered birds around a drinker",
+        "mr": "पाण्याच्या भांड्याजवळ गडद पिसांची लहान पिल्ले"
+       },
+       "public_id": "stand-in/chicks-month-old",
+       "is_stand_in": true
+      },
+      "label": {
+       "en": "1 month",
+       "mr": "१ महिना"
+      }
+     },
+     {
+      "href": "/products/gavran-chicken",
+      "note": {
+       "en": "For the table or for laying",
+       "mr": "चिकन किंवा अंड्यांसाठी"
+      },
+      "image": {
+       "width": 1024,
+       "height": 683,
+       "alt_text": {
+        "en": "A golden-brown cock with a green tail",
+        "mr": "हिरव्या शेपटीचा सोनेरी तपकिरी कोंबडा"
+       },
+       "public_id": "stand-in/rooster-golden",
+       "is_stand_in": true
+      },
+      "label": {
+       "en": "Grown bird",
+       "mr": "मोठी कोंबडी"
+      }
+     }
+    ]
+   }
+  },
+  "about": {
+   "lead": {
+    "text": {
+     "en": "Nutri-Egg is a Gavran poultry business in Baragaon Nandur, near Rahuri in Ahilyanagar district.",
+     "mr": "न्यूट्री-एग हा अहिल्यानगर जिल्ह्यातील राहुरीजवळील बारागाव नांदूर येथील गावरान पोल्ट्री व्यवसाय आहे."
+    },
+    "missing": false
+   },
+   "photo": {
+    "image": {
+     "width": 1024,
+     "height": 768,
+     "alt_text": {
+      "en": "A hen walking with small chicks beside her",
+      "mr": "लहान पिल्लांसोबत चालणारी कोंबडी"
+     },
+     "public_id": "stand-in/hen-with-brood",
+     "is_stand_in": true
+    }
+   },
+   "intro": {
+    "text": {
+     "en": "We sell chicken, eggs and chicks, and work with farmers who raise birds of their own. Nutri-Egg is run by Sandip Natural Farms Pvt. Ltd., the company behind SNF Chicken Hub and SNF Egg Mart.",
+     "mr": "आम्ही चिकन, अंडी आणि पिल्ले विकतो आणि स्वतः कोंबड्या पाळणाऱ्या शेतकऱ्यांसोबत काम करतो. न्यूट्री-एग हा संदीप नॅचरल फार्म्स प्रा. लि. या कंपनीचा ब्रँड आहे. SNF चिकन हब आणि SNF एग मार्ट हेही याच कंपनीचे आहेत."
+    },
+    "title": {
+     "en": "What we do",
+     "mr": "आम्ही काय करतो"
+    },
+    "missing": false
+   },
+   "mission": {
+    "text": {
+     "en": "To help farmers and young people in villages earn from poultry, with good birds, practical training and honest advice.",
+     "mr": "चांगली पिल्ले, प्रत्यक्ष प्रशिक्षण आणि प्रामाणिक सल्ला देऊन गावातील शेतकरी आणि तरुणांना कुक्कुटपालनातून उत्पन्न मिळवण्यास मदत करणे."
+    },
+    "title": {
+     "en": "Our mission",
+     "mr": "आमचे ध्येय"
+    },
+    "missing": false
+   },
+   "vision": {
+    "text": {
+     "en": "To be a name that customers and farmers trust in Gavran poultry.",
+     "mr": "गावरान पोल्ट्रीमध्ये ग्राहक आणि शेतकऱ्यांना विश्वास वाटेल असे नाव बनणे."
+    },
+    "title": {
+     "en": "Our vision",
+     "mr": "आमची दृष्टी"
+    },
+    "missing": false
+   },
+   "start": {
+    "text": {
+     "en": "Test text. The farm’s real story goes here: who started it, in which year, and why. Two or three short paragraphs and one photo are enough.",
+     "mr": "चाचणी मजकूर. येथे फार्मची खरी गोष्ट येईल: कोणी, कोणत्या वर्षी आणि का सुरू केले. दोन-तीन छोटे परिच्छेद आणि एक फोटो पुरेसा आहे."
+    },
+    "title": {
+     "en": "How we started",
+     "mr": "आमची सुरुवात"
+    },
+    "missing": false
+   },
+   "raising": {
+    "text": {
+     "en": "Test text. The birds have a shed for the night and open ground in the day. They get grain, greens and clean water. The farm will replace this with its own account.",
+     "mr": "चाचणी मजकूर. कोंबड्यांना रात्रीसाठी शेड आणि दिवसा मोकळी जागा असते. त्यांना धान्य, हिरवा चारा आणि स्वच्छ पाणी मिळते. फार्म येथे स्वतःची माहिती देईल."
+    },
+    "title": {
+     "en": "How we raise our birds",
+     "mr": "आम्ही कोंबड्या कशा पाळतो"
+    },
+    "missing": false
+   },
+   "team": {
+    "text": {
+     "en": "Test text. Farm manager, bird care, orders and deliveries. Real names and photos are added with each person’s permission.",
+     "mr": "चाचणी मजकूर. फार्म व्यवस्थापक, पक्ष्यांची देखभाल, ऑर्डर आणि डिलिव्हरी. प्रत्येकाच्या परवानगीने खरी नावे आणि फोटो जोडले जातील."
+    },
+    "title": {
+     "en": "Our team",
+     "mr": "आमची टीम"
+    },
+    "missing": false
+   }
+  },
+  "services": {
+   "intro": {
+    "text": {
+     "en": "Whether you are planning your first shed or already keep birds, tell us where you are and we will tell you how we can help.",
+     "mr": "तुम्ही पहिली शेड बांधत असाल किंवा आधीच कोंबड्या पाळत असाल, तुमची स्थिती सांगा. आम्ही कशी मदत करू शकतो ते कळवू."
+    },
+    "missing": false
+   }
+  },
+  "training": {
+   "intro": {
+    "text": {
+     "en": "Plain guides you can read here, and practical training you can ask us about.",
+     "mr": "येथे वाचता येतील अशा सोप्या मार्गदर्शिका आणि प्रत्यक्ष प्रशिक्षणाची माहिती."
+    },
+    "missing": false
+   },
+   "topics": {
+    "items": [
+     {
+      "en": "Introduction to Gavran poultry farming",
+      "mr": "गावरान कुक्कुटपालनाची ओळख"
+     },
+     {
+      "en": "Vaccination",
+      "mr": "लसीकरण"
+     },
+     {
+      "en": "Growth, week by week",
+      "mr": "आठवड्यानुसार वाढ"
+     },
+     {
+      "en": "Planning the business",
+      "mr": "व्यवसायाचे नियोजन"
+     }
+    ]
+   }
+  },
+  "partner": {
+   "photo": {
+    "image": {
+     "width": 1024,
+     "height": 659,
+     "alt_text": {
+      "en": "A cock and a hen on rough ground",
+      "mr": "जमिनीवर एक कोंबडा आणि एक कोंबडी"
+     },
+     "public_id": "stand-in/rooster-and-hen",
+     "is_stand_in": true
+    }
+   },
+   "intro": {
+    "text": {
+     "en": "Some farms and shops work with us. If you would like to, tell us about your place, your experience and what you have in mind.",
+     "mr": "काही फार्म आणि दुकाने आमच्यासोबत काम करतात. तुम्हालाही इच्छा असेल, तर तुमची जागा, अनुभव आणि कल्पना आम्हाला सांगा."
+    },
+    "missing": false
+   },
+   "terms": {
+    "text": {
+     "en": "Test text. A partner needs a clean shop or shed, a phone with WhatsApp and one person in charge. The farm supplies stock and training. Costs are agreed in writing.",
+     "mr": "चाचणी मजकूर. भागीदाराकडे स्वच्छ दुकान किंवा शेड, व्हॉट्सॲप असलेला फोन आणि एक जबाबदार व्यक्ती हवी. फार्म माल आणि प्रशिक्षण देते. खर्च लेखी ठरतो."
+    },
+    "missing": false
+   }
+  },
+  "privacy": {
+   "collect": {
+    "text": {
+     "en": "Your name, mobile number and message when you send an enquiry, and your email and town if you choose to give them.",
+     "mr": "चौकशी पाठवताना तुमचे नाव, मोबाईल नंबर आणि संदेश, तसेच तुम्ही दिल्यास ईमेल आणि गाव."
+    },
+    "title": {
+     "en": "What we collect",
+     "mr": "आम्ही कोणती माहिती घेतो"
+    },
+    "missing": false
+   },
+   "why": {
+    "text": {
+     "en": "Only to answer you and to supply what you ask for. We do not sell your details.",
+     "mr": "फक्त तुम्हाला उत्तर देण्यासाठी आणि तुम्ही मागितलेली वस्तू किंवा सेवा देण्यासाठी. आम्ही तुमची माहिती विकत नाही."
+    },
+    "title": {
+     "en": "Why",
+     "mr": "कशासाठी"
+    },
+    "missing": false
+   },
+   "how-long": {
+    "text": {
+     "en": "We erase enquiry details 12 months after the enquiry is closed.",
+     "mr": "चौकशी पूर्ण झाल्यावर १२ महिन्यांनी आम्ही ती माहिती पुसून टाकतो."
+    },
+    "title": {
+     "en": "How long",
+     "mr": "किती काळ"
+    },
+    "missing": false
+   },
+   "other-services": {
+    "text": {
+     "en": "Orders open in WhatsApp, which has its own privacy policy. The map loads from Google only when you ask for it.",
+     "mr": "ऑर्डर व्हॉट्सॲपमध्ये उघडते. त्याचे स्वतःचे गोपनीयता धोरण आहे. तुम्ही सांगितल्यावरच गूगलचा नकाशा उघडतो."
+    },
+    "title": {
+     "en": "WhatsApp and maps",
+     "mr": "व्हॉट्सॲप आणि नकाशा"
+    },
+    "missing": false
+   },
+   "choices": {
+    "text": {
+     "en": "Contact us to see, correct or erase your details.",
+     "mr": "तुमची माहिती पाहण्यासाठी, दुरुस्त करण्यासाठी किंवा पुसण्यासाठी आमच्याशी संपर्क साधा."
+    },
+    "title": {
+     "en": "Your choices",
+     "mr": "तुमचे अधिकार"
+    },
+    "missing": false
+   }
+  },
+  "terms": {
+   "orders": {
+    "text": {
+     "en": "A message from this site is a request. An order begins when our team confirms price, stock and delivery.",
+     "mr": "या संकेतस्थळावरून पाठवलेला संदेश ही मागणी असते. आमच्या टीमने दर, उपलब्धता आणि डिलिव्हरी कळवल्यावर ऑर्डर निश्चित होते."
+    },
+    "title": {
+     "en": "Orders",
+     "mr": "ऑर्डर"
+    },
+    "missing": false
+   },
+   "prices": {
+    "text": {
+     "en": "Prices can change. The price our team confirms is the one that applies.",
+     "mr": "दर बदलू शकतात. आमच्या टीमने कळवलेला दर लागू होतो."
+    },
+    "title": {
+     "en": "Prices",
+     "mr": "दर"
+    },
+    "missing": false
+   },
+   "delivery": {
+    "text": {
+     "en": "Test text. We deliver in Rahuri and nearby villages on Tuesday and Friday. Delivery costs ₹40, and is free above ₹1,000. Pay in cash or by UPI.",
+     "mr": "चाचणी मजकूर. राहुरी आणि जवळच्या गावांत मंगळवारी आणि शुक्रवारी डिलिव्हरी. शुल्क ₹40, आणि ₹1,000 पेक्षा जास्त ऑर्डरवर मोफत. रोख किंवा UPI ने पैसे द्या."
+    },
+    "title": {
+     "en": "Delivery and payment",
+     "mr": "डिलिव्हरी आणि पैसे"
+    },
+    "missing": false
+   }
+  },
+  "refunds": {
+   "cancelling": {
+    "text": {
+     "en": "Test text. You can cancel until 6 pm on the day before delivery.",
+     "mr": "चाचणी मजकूर. डिलिव्हरीच्या आदल्या दिवशी संध्याकाळी ६ वाजेपर्यंत ऑर्डर रद्द करता येते."
+    },
+    "title": {
+     "en": "Cancelling",
+     "mr": "ऑर्डर रद्द करणे"
+    },
+    "missing": false
+   },
+   "problems": {
+    "text": {
+     "en": "Test text. Send a photo on WhatsApp within 24 hours. We replace the item or return the money.",
+     "mr": "चाचणी मजकूर. २४ तासांत व्हॉट्सॲपवर फोटो पाठवा. आम्ही वस्तू बदलून देतो किंवा पैसे परत करतो."
+    },
+    "title": {
+     "en": "A problem with your order",
+     "mr": "ऑर्डरमध्ये अडचण"
+    },
+    "missing": false
+   },
+   "live-chicks": {
+    "text": {
+     "en": "Test text. Count the chicks when they arrive. Tell us the same day about any that are weak or dead.",
+     "mr": "चाचणी मजकूर. पिल्ले आल्यावर मोजून घ्या. अशक्त किंवा मृत पिल्लांबद्दल त्याच दिवशी कळवा."
+    },
+    "title": {
+     "en": "Live chicks",
+     "mr": "जिवंत पिल्ले"
+    },
+    "missing": false
+   }
+  }
+ }
+}
