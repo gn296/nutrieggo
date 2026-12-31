@@ -9,7 +9,7 @@ export function Layout({ children }) {
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#244D35" />
+        <meta name="theme-color" content="#FFC42E" />
         <link rel="icon" href="/favicon.png" />
         <Meta />
         <Links />

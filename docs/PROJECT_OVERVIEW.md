@@ -2,7 +2,7 @@
 
 ## 1. The business
 
-Nutri-Egg is the brand of Sandip Natural Farms Pvt. Ltd. (SNF), which runs a Gavran poultry business from Baragaon Nandur, Taluka Rahuri, Maharashtra. It sells chicken, eggs and chicks, and offers training and farm support to farmers. SNF Chicken Hub and SNF Egg Mart both describe themselves as initiatives of the same company, so the new site treats them as product lines under one parent brand.
+Nutrieggo is the brand of Nevase Natural Farm and Nutrieggo LLP, which runs a Gavran poultry business from Gulunche, Taluka Purandhar, District Pune, Maharashtra. It sells chicken, eggs and chicks, and offers training and farm support to farmers.
 
 **Audiences**
 
@@ -91,7 +91,7 @@ Company name, two shared phone numbers, Marathi and English, about page, contact
 ## 5. Information we need from the business
 
 **Most useful to have early (temporary data stands in until then)**
-1. A Nutri-Egg logo as SVG, AI, CDR or large transparent PNG, and which domain to use.
+1. A Nutrieggo logo as SVG, AI, CDR or large transparent PNG, and which domain to use.
 2. Farm photographs. See the shot list in [BRAND_GUIDELINES.md](BRAND_GUIDELINES.md). This has the largest effect on design quality.
 3. Which services are really offered today, out of the eight listed on the current site.
 4. How the birds are raised: free range or shed, feed, medicines, age at sale, breed.
@@ -120,12 +120,12 @@ On 29 December 2026 you asked us to use temporary data for now. Missing informat
 
 | Item | Temporary value | Replace with |
 |---|---|---|
-| Logo | The name Nutri-Egg set in the heading typeface | A Nutri-Egg logo as a vector or transparent PNG |
+| Logo | Supplied on 31 December 2026 as a JPG | A vector file for print |
 | Photos | Freely licensed photos, marked "stand-in", never captioned as our farm | Photos from the shot list |
 | Prices | The current site prices in section 2, without struck-out prices | Confirmed prices |
-| Phone and WhatsApp | +91 95793 82332, shown on all three sites and labelled WhatsApp on Egg Mart | Confirmed numbers |
-| Email | `info@sandipnaturalfarms.in` | The address that is really read |
-| Address | Baragaon Nandur, Taluka Rahuri, District Ahilyanagar, Maharashtra 413705 | Confirmed spelling |
+| Phone and WhatsApp | +91 86050 69128 (phone and WhatsApp) and +91 99223 72675, given by the owner on 31 December 2026 | Confirmed numbers |
+| Email | `info@nutrieggo.com` | The address that is really read |
+| Address | Gulunche, Taluka Purandhar, District Pune, Maharashtra 412102 | Confirmed spelling |
 | Working hours, delivery, refund and partner rules | Made-up examples that say "test" (चाचणी) | Real rules |
 | Services | Training, consultancy, contract farming, chick supply, feed, equipment and expert support, each marked "Sample". Medicines and doctor support are left out | Confirmed list |
 | How birds are raised, farm story, team | Example text that begins "Test text". No names | The farm's own account |

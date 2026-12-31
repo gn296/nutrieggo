@@ -4,27 +4,27 @@
 
 | Level | Name | Use |
 |---|---|---|
-| Brand | **Nutri-Egg** (न्यूट्री-एग) | Website, dashboard, WhatsApp messages, all documents |
-| Company | Sandip Natural Farms Pvt. Ltd. | Footer, policies, one line on the About page |
-| Earlier names | SNF Chicken Hub, SNF Egg Mart | One line on the About page, so existing customers know they are in the right place |
+| Brand | **Nutrieggo** (न्यूट्रीएगो) | Website, dashboard, WhatsApp messages, all documents |
+| Company | Nevase Natural Farm and Nutrieggo LLP | Footer, policies, one line on the About page |
 
-The brand changed from Sandip Natural Farms to Nutri-Egg on 29 December 2026, at the owner's request. The company's legal name, email address, domains and social media accounts have not changed.
+On 31 December 2026 the owner corrected the brand spelling to Nutrieggo (earlier written Nutri-Egg) and gave the company name, address, phone numbers and email now in use: Nevase Natural Farm and Nutrieggo LLP, Gulunche, Taluka Purandhar, District Pune, Maharashtra 412102. The domain is nutrieggo.com. The old social media links were removed until there are Nutrieggo accounts.
 
 **To confirm before launch**
-- The Marathi spelling, न्यूट्री-एग.
-- That the name is free to use in India. "Nutri-Egg" has been [registered as a trademark in the United States](https://trademark.justia.com/742/55/nutri-egg-74255926.html), and similar egg brands may exist here. A trademark agent can check the Indian register.
+- The Marathi spelling, न्यूट्रीएगो.
+- That the name is free to use in India. The similar "Nutri-Egg" has been [registered as a trademark in the United States](https://trademark.justia.com/742/55/nutri-egg-74255926.html), and similar egg brands may exist here. A trademark agent can check the Indian register.
 - That "Nutri" is acceptable on food labels. It can be read as a nutrition claim, so ask whoever handles the FSSAI licence.
 
 ## 2. Logo
 
-- There is no Nutri-Egg logo yet. The site shows the name in the heading typeface (`Logo.jsx`), in forest green on light backgrounds and cream on dark ones. The browser tab icon is a plain "N".
-- When there is a logo, supply an SVG or large transparent PNG, in a light and a dark version. It goes in that one component.
+- The owner supplied the logo on 31 December 2026. The original and a transparent copy are in `docs/brand/`.
+- The website shows it without the small "Organic eggs" line, which cannot be read at header size (`Logo.jsx`, `src/assets/images/logo.webp`). The browser tab icon is the egg from the logo.
+- Its green lettering needs a light ground. On dark areas use the copy with light lettering (`src/assets/images/logo-light.webp`), with no panel behind it.
 - Do not place it on a busy photo, inside a circle, or with a shadow.
-- The earlier SNF logo is not used, because it spells out the old name.
+- For print, ask the designer for an SVG, AI or CDR file.
 
 ## 3. Colour and type
 
-Values are in [UI_UX_DESIGN_GUIDELINES.md](UI_UX_DESIGN_GUIDELINES.md). In short: forest green leads, cream is the ground, marigold is a rare highlight. Maroon and orange from the current sites are retired online. Posters and boards can change when they are next printed.
+Values are in [UI_UX_DESIGN_GUIDELINES.md](UI_UX_DESIGN_GUIDELINES.md). In short: egg-yolk yellow and peacock blue on a near-white ground. Maroon and orange from the current sites are retired online. Posters and boards can change when they are next printed.
 
 ## 4. Voice
 
@@ -43,8 +43,8 @@ Marathi is written first-hand in everyday language, not translated word for word
 
 The brief suggests: **"From Our Farm to Your Home – Naturally Raised, Farm Fresh."** It can be used once the farm confirms how the birds are raised.
 
-Until then, a version that needs no proof: **"Gavran chicken, eggs and chicks, straight from our farm in Rahuri."**
-Marathi: **"राहुरीच्या आमच्या फार्मवरून थेट गावरान चिकन, अंडी आणि पिल्ले."** (for review)
+Until then, a version that needs no proof: **"Gavran chicken, eggs and chicks, straight from our farm in Gulunche."**
+Marathi: **"गुळुंचे येथील आमच्या फार्मवरून थेट गावरान चिकन, अंडी आणि पिल्ले."** (for review)
 
 ## 5. Claims register
 
@@ -53,6 +53,7 @@ Every claim below appears on a current site. **None may be published until its s
 | Claim | Found on | Needed to confirm | Status |
 |---|---|---|---|
 | "Gavran" birds and eggs | All | Breed or source | To confirm |
+| "Organic eggs" | New logo | Organic certificate that covers the eggs | To confirm |
 | "Naturally raised" | Farm site | Feed, space, medicine practice | To confirm |
 | "100% pure" | Chicken Hub, Egg Mart | Meaning and proof | **Do not use** |
 | "Disease-resistant" chicks | Farm site | No chick can be promised this | **Do not use** |
@@ -105,6 +106,6 @@ Until launch, freely licensed photos (for example Unsplash or Pexels) may stand 
 ## 7. Content rules
 
 - Prices in rupees: ₹1,299. Weights: 1 kg. Ages: 15 days old.
-- District is written Ahilyanagar.
+- The farm's district is Pune.
 - Health and disease content is reviewed by a qualified person, and shows their name and the date.
 - Do not give medicine doses on the site. Advise the reader to speak to a veterinarian.

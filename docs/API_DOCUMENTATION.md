@@ -107,7 +107,7 @@ Used mainly by the build. They return only active or published items, in all lan
   "name": "Test Customer",
   "phone": "9876543210",
   "email": null,
-  "city": "Rahuri",
+  "city": "Gulunche",
   "message": "Need 10 trays every week.",
   "product_slug": "gavran-eggs",
   "service_slug": null,

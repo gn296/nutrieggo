@@ -106,7 +106,7 @@ export default function EnquiryForm({ type: startType, product, service }) {
       <div>
         <label className="flex items-start gap-3">
           <input type="checkbox" name="consent" checked={values.consent} onChange={change} aria-invalid={errors.consent ? 'true' : undefined}
-            aria-describedby={errors.consent ? 'consent-error' : undefined} className="mt-1 size-5 shrink-0 accent-forest" />
+            aria-describedby={errors.consent ? 'consent-error' : undefined} className="mt-1 size-5 shrink-0 accent-peacock" />
           <span>{t('form.consent')}</span>
         </label>
         <Link className="text-link tap pl-8" to={to('/privacy')}>{t('form.privacy')}</Link>

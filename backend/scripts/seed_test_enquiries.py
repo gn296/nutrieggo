@@ -16,7 +16,7 @@ from app.db.session import session_factory
 from app.models import Enquiry, Product, Service
 
 MARK = "test@example.com"
-PHONE = "+919579382332"
+PHONE = "+918605069128"
 # name, type, about, language, status, hours ago, message
 ROWS = [
     ("Test customer 1", "product", "gavran-eggs", "mr", "new", 1, "६ अंड्यांचे ४ पॅक हवे आहेत. उद्या मिळतील का?"),
@@ -40,7 +40,7 @@ def add(db) -> int:
         found = db.scalar(select(model.id).where(model.slug == about)) if about else None
         db.add(Enquiry(
             name=name, type=kind, language=language, status=status, message=message, phone=PHONE, email=MARK,
-            city="Rahuri (test)", consent_at=at, created_at=at, closed_at=at if status in ("closed", "spam") else None,
+            city="Gulunche (test)", consent_at=at, created_at=at, closed_at=at if status in ("closed", "spam") else None,
             **({} if not found else {"service_id" if model is Service else "product_id": found})))
     return len(ROWS)
 

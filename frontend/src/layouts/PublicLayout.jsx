@@ -40,7 +40,7 @@ export default function PublicLayout() {
   return (
     <>
       <a href="#main" className="button sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50">{t('skip')}</a>
-      {temporary && <p className="bg-sand py-1.5 text-center text-sm text-charcoal"><span className="wrap block">{t('preview.strip')}</span></p>}
+      {temporary && <p className="bg-mist py-1.5 text-center text-sm text-charcoal"><span className="wrap block">{t('preview.strip')}</span></p>}
       <LanguageSuggestion />
       <Header />
       <main id="main" tabIndex={-1} className="outline-none"><Outlet /></main>

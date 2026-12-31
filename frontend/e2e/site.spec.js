@@ -48,7 +48,7 @@ test('home to a ready order in four taps', async ({ page }) => {
   await page.getByText('Pack of 12').first().click()
   const button = page.getByRole('main').getByRole('link', { name: 'Order on WhatsApp' }).first()
   const url = new URL(await button.getAttribute('href'))
-  expect(url.host + url.pathname).toBe('wa.me/919579382332')
+  expect(url.host + url.pathname).toBe('wa.me/918605069128')
   const text = url.searchParams.get('text')
   expect(text).toContain('Option: Pack of 12')
   expect(text).toContain('Estimated total: ₹200')
@@ -111,7 +111,7 @@ test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false })
   test('the finished page has name, price, title and language links', async ({ page }) => {
     await page.goto('/mr/products/gavran-eggs')
-    await expect(page).toHaveTitle('गावरान अंडी | न्यूट्री-एग')
+    await expect(page).toHaveTitle('गावरान अंडी खरेदी करा: पुरंदर, पुणे | न्यूट्रीएगो')
     await expect(page.getByText('₹200').first()).toBeVisible()
     await expect(page.locator('link[rel=alternate][hreflang=en]')).toHaveAttribute('href', /\/products\/gavran-eggs$/)
     await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex')

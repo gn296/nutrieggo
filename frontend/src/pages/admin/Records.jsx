@@ -28,7 +28,7 @@ export default function Records() {
       <Screen title={title} note={note} back={kind === 'gallery-categories' ? ['/admin/gallery', 'gallery'] : null} actions={<Link className="button !min-h-11" to={`${home}?id=new`}>Add a {one}</Link>}>
         {mover.problem && <p role="alert" className="mb-3 font-medium text-brick">{mover.problem}</p>}
         <Loaded from={from}>{(rows) => (rows.length ? <ul className="border-t border-outline/40">{rows.map((x, i) => (
-          <li key={x.id} className="relative flex flex-wrap items-center gap-x-5 gap-y-1 border-b border-outline/40 bg-white px-4 py-3 hover:bg-sand">
+          <li key={x.id} className="relative flex flex-wrap items-center gap-x-5 gap-y-1 border-b border-outline/40 bg-white px-4 py-3 hover:bg-mist">
             <div className="min-w-40 flex-1"><Link className="font-bold after:absolute after:inset-0" to={`${home}?id=${x.id}`}>{nameOf(x[titleField])}</Link> <NoMarathi of={x[titleField]} /></div>
             {sorts && <MoveButtons rows={rows} index={i} name={nameOf(x[titleField])} mover={mover} />}
             {(x.status || x.is_active !== undefined) && <StatusTag item={x} />}

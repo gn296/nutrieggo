@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs'
 import { expect, test } from '@playwright/test'
 
 const out = 'build/client'
-const files = readdirSync(out, { recursive: true }).map(String)
+const files = readdirSync(out, { recursive: true }).map((f) => String(f).replaceAll('\\', '/'))
 const pages = files.filter((f) => f.endsWith('.html') && !/^(admin|__spa|404|mr\/404)/.test(f)).map((f) => [f, readFileSync(`${out}/${f}`, 'utf8')])
 const find = (html, pattern) => html.match(pattern)?.[1]
 const facts = (html) => [...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]))
@@ -35,9 +35,14 @@ test('facts for search engines match the page', () => {
   const [product] = facts(eggs)
   expect(product['@type']).toBe('Product')
   expect(product.offers.length).toBeGreaterThan(0)
+  expect(facts(eggs)[1].itemListElement).toHaveLength(4)
   for (const offer of product.offers) expect(eggs).toContain(`₹${Number(offer.price).toLocaleString('en-IN')}`)
   expect(JSON.stringify(product)).not.toMatch(/rating|review/i)
-  expect(facts(pages.find(([f]) => f === 'index.html')[1])[0]['@type']).toBe('LocalBusiness')
+  const farm = facts(pages.find(([f]) => f === 'index.html')[1])[0]
+  expect(farm['@type']).toBe('LocalBusiness')
+  expect(farm.address).toMatchObject({ '@type': 'PostalAddress', addressLocality: 'Gulunche', postalCode: '412102', addressCountry: 'IN' })
+  expect(facts(pages.find(([f]) => f === 'faq.html')[1])[0]['@type']).toBe('FAQPage')
+  expect(facts(pages.find(([f]) => f === 'training/egg-guide.html')[1])[0]['@type']).toBe('Article')
 })
 
 test('no secret, source map or test address is in the finished files', () => {

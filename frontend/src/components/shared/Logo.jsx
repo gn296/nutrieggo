@@ -1,7 +1,9 @@
+import logo from '../../assets/images/logo.webp'
+import logoLight from '../../assets/images/logo-light.webp'
 import { useLanguage } from '../../hooks/useLanguage.js'
 
-/** The name set in the heading typeface, until there is a Nutri-Egg logo. A picture can replace it here. */
-export default function Logo({ light = false, className = 'text-2xl lg:text-3xl' }) {
+/** The Nutrieggo logo. Dark areas use the copy with light lettering, because the green cannot be read there. */
+export default function Logo({ onDark = false, className = 'h-10 sm:h-12 lg:h-14' }) {
   const { t } = useLanguage()
-  return <span className={`block whitespace-nowrap font-display font-semibold leading-none ${light ? 'text-cream' : 'text-forest'} ${className}`}>{t('brand')}</span>
+  return <img src={onDark ? logoLight : logo} width="540" height="186" alt={t('brand')} className={`block w-auto ${className}`} />
 }

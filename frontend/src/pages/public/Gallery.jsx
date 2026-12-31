@@ -8,7 +8,7 @@ import { content } from '../../services/content.js'
 import { pageMeta } from '../../utils/meta.js'
 
 export const loader = async () => content.gallery
-export const meta = ({ location }) => pageMeta({ location, title: 'gallery.title', description: 'gallery.meta' })
+export const meta = ({ location }) => pageMeta({ location, title: 'seo.gallery.title', description: 'seo.gallery.meta' })
 
 export default function Gallery() {
   const { categories, images } = useLoaderData()
@@ -19,10 +19,10 @@ export default function Gallery() {
   return (
     <>
       <PageIntro title={t('gallery.title')}>
-        <div role="group" aria-label={t('gallery.filter')} className="mt-5 flex flex-wrap gap-x-7 border-b border-outline/40">
+        <div role="group" aria-label={t('gallery.filter')} className="mt-6 flex flex-wrap gap-2">
           {[{ slug: null, name: t('gallery.all') }, ...categories].map((c) => (
             <button key={c.slug ?? 'all'} type="button" aria-pressed={filter === c.slug} onClick={() => setFilter(c.slug)}
-              className={`tap -mb-px border-b-2 ${filter === c.slug ? 'border-forest font-bold text-forest' : 'border-transparent hover:border-leaf'}`}>{p(c.name)}</button>
+              className={`choice ${filter === c.slug ? '' : '!bg-white hover:!bg-yolk'}`}>{p(c.name)}</button>
           ))}
         </div>
       </PageIntro>

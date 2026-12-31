@@ -36,7 +36,7 @@ function Bilingual({ field, value, onChange, errors, path }) {
         <Box field={{ ...field, hint: undefined }} label={missingMarathi(value) ? 'Marathi (missing)' : 'Marathi'} lang="mr" multiline={multiline} value={value.mr} onChange={(mr) => onChange({ ...value, mr })} error={errors[`${path}.mr`]} />
       </div>
       {field.rich && <button type="button" className="text-link tap" aria-expanded={look} onClick={() => setLook(!look)}>{look ? 'Close the preview' : 'Show how it will look'}</button>}
-      {look && <div className="grid gap-4 lg:grid-cols-2">{['en', 'mr'].map((l) => <div key={l} lang={l} className="prose bg-cream p-5"><RichText text={value[l]} /></div>)}</div>}
+      {look && <div className="grid gap-4 lg:grid-cols-2">{['en', 'mr'].map((l) => <div key={l} lang={l} className="prose bg-shell p-5"><RichText text={value[l]} /></div>)}</div>}
     </fieldset>
   )
 }
@@ -79,7 +79,7 @@ export function UploadButton({ kind, onDone, label, many = false }) {
   )
 }
 
-export const Thumb = ({ image, className = 'size-20' }) => <img src={photoUrl(image, 400)} alt="" className={`shrink-0 bg-sand object-cover ${className}`} />
+export const Thumb = ({ image, className = 'size-20' }) => <img src={photoUrl(image, 400)} alt="" className={`shrink-0 bg-mist object-cover ${className}`} />
 
 function PhotoField({ field, value, onChange, errors, path }) {
   return (
@@ -103,7 +103,7 @@ function PhotoField({ field, value, onChange, errors, path }) {
 function Tick({ field, value, onChange, error }) {
   return (
     <div>
-      <label className="tap gap-3 font-medium"><input type="checkbox" className="size-5 shrink-0 accent-forest" checked={value} onChange={(e) => onChange(e.target.checked)} />{field.label}</label>
+      <label className="tap gap-3 font-medium"><input type="checkbox" className="size-5 shrink-0 accent-peacock" checked={value} onChange={(e) => onChange(e.target.checked)} />{field.label}</label>
       {field.hint && <p className="text-sm text-stone">{field.hint}</p>}
       <Problem code={error} />
     </div>

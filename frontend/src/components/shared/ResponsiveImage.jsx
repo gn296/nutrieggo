@@ -19,7 +19,7 @@ export default function ResponsiveImage({ image, sizes = '100vw', priority = fal
       src={address(Math.min(800, image.width))} srcSet={offered.map((w) => `${address(w)} ${w}w`).join(', ')} sizes={sizes}
       width={image.width} height={image.height} alt={alt}
       loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : 'auto'} decoding="async"
-      className={`block h-auto w-full bg-sand ${className}`}
+      className={`photo block h-auto w-full bg-mist ${className}`}
     />
   )
 }

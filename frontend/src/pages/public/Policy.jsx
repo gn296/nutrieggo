@@ -18,7 +18,7 @@ export default function Policy() {
   const { t, p } = useLanguage()
   return (
     <>
-      <PageIntro title={t(page.title)}>{draft && <p className="mt-4 font-medium text-earth-dark">{t('policy.draft')}</p>}</PageIntro>
+      <PageIntro title={t(page.title)}>{draft && <p className="mt-4 font-medium text-amber">{t('policy.draft')}</p>}</PageIntro>
       <div className="wrap pb-14 lg:pb-24"><div className="prose max-w-prose">
         {page.sections.map((s) => <section key={p(s.title)}><h2 className="mb-2">{p(s.title)}</h2>{s.missing ? <ToConfirm>{p(s.text)}</ToConfirm> : <p>{p(s.text)}</p>}</section>)}
       </div></div>

@@ -17,9 +17,9 @@ export default function Lightbox({ images, index, onChange, onClose }) {
       onClick={(e) => { if (e.target === dialog.current) dialog.current.close() }}
       onTouchStart={(e) => { startX.current = e.touches[0].clientX }}
       onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - startX.current; if (Math.abs(d) > 50) move(d < 0 ? 1 : -1) }}
-      className="on-dark m-auto w-full max-w-5xl bg-transparent p-4 text-cream">
+      className="on-dark m-auto w-full max-w-5xl bg-transparent p-4 text-shell">
       <figure>
-        <ResponsiveImage image={image} alt={p(image.alt_text)} sizes="(min-width: 1024px) 64rem, 100vw" priority className="max-h-[70dvh] !bg-transparent object-contain" />
+        <ResponsiveImage image={image} alt={p(image.alt_text)} sizes="(min-width: 1024px) 64rem, 100vw" priority className="max-h-[70dvh] !rounded-none !bg-transparent object-contain" />
         <figcaption className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-1">
           <span className="mr-auto">{p(image.caption)}</span>
           <span className="tabular-nums" aria-live="polite">{t('gallery.count', { current: index + 1, total: images.length })}</span>

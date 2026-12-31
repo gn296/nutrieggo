@@ -1,6 +1,6 @@
-# Nutri-Egg: unified website
+# Nutrieggo: unified website
 
-One website, under the brand Nutri-Egg, for the whole business of Sandip Natural Farms Pvt. Ltd., Baragaon Nandur, Rahuri, Maharashtra. It replaces three separate sites:
+One website, under the brand Nutrieggo, for the whole business of Nevase Natural Farm and Nutrieggo LLP, Gulunche, Purandhar, Maharashtra. It replaces three separate sites:
 
 | Current site | What it does today | Where it goes in the new site |
 |---|---|---|

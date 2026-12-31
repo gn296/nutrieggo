@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "react-router dev",
+    "phone": "react-router dev --host",
     "build": "node scripts/fetch-content.mjs && react-router build && node scripts/finish-build.mjs",
     "serve": "node scripts/serve.mjs",
     "test": "vitest run",

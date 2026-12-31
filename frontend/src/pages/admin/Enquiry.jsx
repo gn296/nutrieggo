@@ -27,7 +27,7 @@ function Details({ enquiry: x, set, reload }) {
       run(async () => { await api.delete(`/enquiries/${x.id}`); navigate('/admin/enquiries', { replace: true }) })
     }
   }
-  const greeting = x.language === 'mr' ? `नमस्कार ${x.name}, आपल्या चौकशीबद्दल (${x.reference}) न्यूट्री-एगकडून संपर्क करत आहोत.` : `Hello ${x.name}, this is Nutri-Egg about your enquiry ${x.reference}.`
+  const greeting = x.language === 'mr' ? `नमस्कार ${x.name}, आपल्या चौकशीबद्दल (${x.reference}) न्यूट्रीएगोकडून संपर्क करत आहोत.` : `Hello ${x.name}, this is Nutrieggo about your enquiry ${x.reference}.`
   const facts = [
     ['Phone', x.phone], ['Email', x.email && <a className="underline" href={`mailto:${x.email}`}>{x.email}</a>], ['Town', x.city], ['About', enquiryTypeNames[x.type]],
     ['Product or service', nameOf((x.product ?? x.service)?.name)], ['Website language', x.language === 'mr' ? 'Marathi' : 'English'], ['Received', when(x.created_at)],
@@ -41,7 +41,7 @@ function Details({ enquiry: x, set, reload }) {
           <a className="button-quiet" href={whatsappLink(x.phone, greeting)} target="_blank" rel="noreferrer">WhatsApp</a>
         </div>}
         <h2 className="mb-1 font-bold">Message</h2>
-        <p lang={x.language} className="border-l-4 border-leaf bg-white p-4 break-words whitespace-pre-line">{x.message}</p>
+        <p lang={x.language} className="border-l-4 border-yolk bg-white p-4 break-words whitespace-pre-line">{x.message}</p>
         <h2 className="mt-8 mb-2 font-bold">Notes</h2>
         <ul className="mb-4">{x.notes.map((n) => <li key={n.id} className="border-t border-outline/40 py-2"><p className="break-words whitespace-pre-line">{n.body}</p><p className="text-sm text-stone">{n.admin.display_name}, {when(n.created_at)}</p></li>)}</ul>
         <form onSubmit={addNote}>

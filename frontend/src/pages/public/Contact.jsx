@@ -9,7 +9,7 @@ import { pageMeta } from '../../utils/meta.js'
 
 const brief = ({ slug, name }) => ({ slug, name })
 export const loader = async () => ({ services: content.services.map(brief), products: content.products.map(brief) })
-export const meta = ({ location }) => pageMeta({ location, title: 'contact.title', description: 'contact.meta' })
+export const meta = ({ location }) => pageMeta({ location, title: 'seo.contact.title', description: 'seo.contact.meta' })
 
 // The shareable preview page is not allowed to load maps, so only the directions link shows there.
 const canEmbed = import.meta.env.MODE !== 'preview'
@@ -35,12 +35,12 @@ export default function Contact() {
           <WhatsAppButton className="mt-6 mb-8" />
           <ContactDetails full />
         </div>
-        <section className="lg:col-span-7" aria-labelledby="form-title">
+        <section className="panel lg:col-span-7" aria-labelledby="form-title">
           <h2 id="form-title" className="section-title mb-6">{t('form.title')}</h2>
           <EnquiryForm product={about.product} service={about.service} />
         </section>
       </div>
-      {map && <section className="bg-sand">
+      {map && <section className="bg-mist">
         {showMap ? (
           <iframe title={t('contact.mapTitle')} src={`https://www.google.com/maps?q=${place}&z=15&output=embed`} className="block h-[28rem] w-full border-0" referrerPolicy="no-referrer-when-downgrade" />
         ) : (

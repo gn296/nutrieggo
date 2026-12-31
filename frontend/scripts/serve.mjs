@@ -1,7 +1,7 @@
 // Serves the finished build the way Cloudflare Pages does, for local checks and tests.
 import { createServer } from 'node:http'
 import { readFile, stat } from 'node:fs/promises'
-import { extname, join, normalize } from 'node:path'
+import { extname, join, posix } from 'node:path'
 import { gzipSync } from 'node:zlib'
 
 const root = 'build/client'
@@ -10,7 +10,7 @@ const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
 const isFile = (p) => stat(p).then((s) => s.isFile(), () => false)
 
 createServer(async (req, res) => {
-  const path = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname))
+  const path = posix.normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname))
   let status = 200
   let file = join(root, path)
   if (!(await isFile(file))) file = path === '/' ? join(root, 'index.html') : join(root, `${path.replace(/\/$/, '')}.html`)

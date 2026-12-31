@@ -18,13 +18,13 @@ export default function Products() {
         return <>
           <div className="mb-4 flex flex-wrap items-end gap-x-6 gap-y-2">
             <label className="font-medium">Find a product<input type="search" className="field mt-1" value={q} onChange={(e) => setQ(e.target.value)} /></label>
-            <label className="tap gap-3"><input type="checkbox" className="size-5 accent-forest" checked={archived} onChange={(e) => setArchived(e.target.checked)} />Show archived products</label>
+            <label className="tap gap-3"><input type="checkbox" className="size-5 accent-peacock" checked={archived} onChange={(e) => setArchived(e.target.checked)} />Show archived products</label>
           </div>
           {rows.length ? <ul className="border-t border-outline/40">{rows.map((x) => {
             const photo = x.images.find((i) => i.is_primary) ?? x.images[0]
             return (
-              <li key={x.id} className="relative flex items-center gap-4 border-b border-outline/40 bg-white p-3 hover:bg-sand">
-                {photo ? <Thumb image={photo} className="size-16" /> : <span className="grid size-16 shrink-0 place-items-center bg-sand text-center text-sm">No photo</span>}
+              <li key={x.id} className="relative flex items-center gap-4 border-b border-outline/40 bg-white p-3 hover:bg-mist">
+                {photo ? <Thumb image={photo} className="size-16" /> : <span className="grid size-16 shrink-0 place-items-center bg-mist text-center text-sm">No photo</span>}
                 <div className="min-w-0 flex-1">
                   <Link className="font-bold after:absolute after:inset-0" to={`/admin/product?id=${x.id}`}>{x.name.en}</Link> <NoMarathi of={x.name} />
                   <p className="text-stone">{x.category.name.en}{x.is_featured && ', featured'}</p>

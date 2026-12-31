@@ -81,7 +81,7 @@ function Photos({ product, reload }) {
         <li key={x.id} className="border-b border-outline/40 bg-white p-4">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <Thumb image={x} />
-            <span className="min-w-0 flex-1">{x.alt_text.en}{x.is_stand_in && <span className="block text-sm text-earth-dark">Temporary photo</span>}</span>
+            <span className="min-w-0 flex-1">{x.alt_text.en}{x.is_stand_in && <span className="block text-sm text-amber">Temporary photo</span>}</span>
             {x.is_primary ? <Tag>Main photo</Tag> : <button type="button" className="text-link tap" disabled={busy} onClick={() => run(() => api.patch(`/product-images/${x.id}`, { updated_at: x.updated_at, is_primary: true }))}>Make main</button>}
             <button type="button" className="text-link tap" aria-expanded={open === x.id} aria-label={`${open === x.id ? 'Close' : 'Describe'} photo ${i + 1}`} onClick={() => setOpen(open === x.id ? null : x.id)}>{open === x.id ? 'Close' : 'Describe'}</button>
             <button type="button" className="text-link tap" disabled={busy} aria-label={`Delete photo ${i + 1}`} onClick={() => remove(x)}>Delete</button>
@@ -131,7 +131,7 @@ export default function Product() {
             <Options product={product} reload={from.reload} />
             <Photos product={product} reload={from.reload} />
             {shown.variants.length > 0 && shown.images.length > 0 && <Part title="How it looks in the product list">
-              <div inert className="max-w-xs bg-cream"><ProductCard product={shown} /></div>
+              <div inert className="max-w-xs bg-shell"><ProductCard product={shown} /></div>
             </Part>}
           </>}
         </>

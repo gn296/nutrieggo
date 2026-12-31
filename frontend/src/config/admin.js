@@ -77,7 +77,7 @@ export const records = {
     fields: [
       { name: 'customer_name', label: 'Customer name', type: 'text' }, { name: 'place', label: 'Town or village', type: 'text' }, text('quote', 'Their words'),
       { name: 'original_language', label: 'They said it in', type: 'select', required: true, start: 'mr', options: { mr: 'Marathi', en: 'English' } },
-      { name: 'permission_note', label: 'How they gave permission', type: 'text', hint: 'For example: WhatsApp message to Sandip.' }, { name: 'permission_on', label: 'Permission given on', type: 'date' }, status,
+      { name: 'permission_note', label: 'How they gave permission', type: 'text', hint: 'For example: WhatsApp message to the farm.' }, { name: 'permission_on', label: 'Permission given on', type: 'date' }, status,
     ],
   },
   branches: {

@@ -6,7 +6,7 @@ import { useLoad } from '../../hooks/useLoad.js'
 import { api } from '../../services/admin.js'
 
 const Count = ({ to, label, total, part, partLabel }) => (
-  <Link to={to} className="group block border-t-2 border-forest pt-3">
+  <Link to={to} className="group block border-t-2 border-peacock pt-3">
     <span className="font-medium group-hover:underline">{label}</span>
     <span className="block text-4xl leading-tight font-bold tabular-nums">{part}</span>
     <span className="text-stone">{partLabel}, {total} in total</span>

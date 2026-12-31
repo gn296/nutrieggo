@@ -1,7 +1,8 @@
 import axios from 'axios'
+import { apiBase } from './apiBase.js'
 import { logOut, token } from './firebase.js'
 
-export const api = axios.create({ baseURL: `${import.meta.env.VITE_API_URL ?? ''}/api/v1/admin`, timeout: 90_000 })
+export const api = axios.create({ baseURL: `${apiBase ?? ''}/api/v1/admin`, timeout: 90_000 })
 const listeners = new Set()
 /** Calls back after every saved change, so the "not yet live" count stays right. */
 export const onSaved = (callback) => { listeners.add(callback); return () => listeners.delete(callback) }

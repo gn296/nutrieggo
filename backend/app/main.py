@@ -19,7 +19,7 @@ set_up_logging()
 settings = get_settings()
 # The API's own pages are for development. Online they are off.
 hidden = {"docs_url": None, "redoc_url": None, "openapi_url": None} if settings.is_online else {"redoc_url": None}
-app = FastAPI(title="Nutri-Egg API", version="1.0", **hidden)
+app = FastAPI(title="Nutrieggo API", version="1.0", **hidden)
 
 app.add_middleware(RequestContext)
 app.add_middleware(  # added last, so it is outermost and errors also carry its headers

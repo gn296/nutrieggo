@@ -2,38 +2,25 @@
  "content_read_at": "2026-12-29T00:00:00.000Z",
  "settings": {
   "business": {
-   "map_lat": 19.3551399,
-   "map_lng": 74.589358,
-   "legal_name": "Sandip Natural Farms Pvt. Ltd."
+   "map_lat": null,
+   "map_lng": null,
+   "legal_name": "Nevase Natural Farm and Nutrieggo LLP"
   },
   "phones": [
-   "+919579382332",
-   "+917219687798"
+   "+918605069128",
+   "+919922372675"
   ],
-  "whatsapp": "+919579382332",
-  "email": "info@sandipnaturalfarms.in",
+  "whatsapp": "+918605069128",
+  "email": "info@nutrieggo.com",
   "address": {
-   "en": "Baragaon Nandur, Taluka Rahuri, District Ahilyanagar, Maharashtra 413705",
-   "mr": "बारागाव नांदूर, ता. राहुरी, जि. अहिल्यानगर, महाराष्ट्र 413705"
+   "en": "Gulunche, Taluka Purandhar, District Pune, Maharashtra 412102",
+   "mr": "गुळुंचे, ता. पुरंदर, जि. पुणे, महाराष्ट्र 412102"
   },
   "hours": {
    "en": "Monday to Saturday, 9 am to 6 pm (test)",
    "mr": "सोमवार ते शनिवार, सकाळी ९ ते संध्याकाळी ६ (चाचणी)"
   },
-  "social_links": [
-   {
-    "url": "https://instagram.com/sandipaghav_",
-    "name": "Instagram"
-   },
-   {
-    "url": "https://facebook.com/sandip.aghav.5",
-    "name": "Facebook"
-   },
-   {
-    "url": "https://youtube.com/@sandipaghav_",
-    "name": "YouTube"
-   }
-  ],
+  "social_links": [],
   "fssai": null,
   "content_status": {
    "temporary": true
@@ -291,12 +278,12 @@
     "mr": "चाचणी शाखा १"
    },
    "address": {
-    "en": "Test address 1, District Ahilyanagar",
-    "mr": "चाचणी पत्ता १, जि. अहिल्यानगर"
+    "en": "Test address 1, District Pune",
+    "mr": "चाचणी पत्ता १, जि. पुणे"
    },
    "district": null,
    "phones": [
-    "+919579382332"
+    "+918605069128"
    ],
    "map_url": null,
    "opened_on": null,
@@ -309,12 +296,12 @@
     "mr": "चाचणी शाखा २"
    },
    "address": {
-    "en": "Test address 2, District Ahilyanagar",
-    "mr": "चाचणी पत्ता २, जि. अहिल्यानगर"
+    "en": "Test address 2, District Pune",
+    "mr": "चाचणी पत्ता २, जि. पुणे"
    },
    "district": null,
    "phones": [
-    "+919579382332"
+    "+918605069128"
    ],
    "map_url": null,
    "opened_on": null,
@@ -2190,8 +2177,8 @@
      "is_stand_in": true
     },
     "title": {
-     "en": "Gavran chicken, eggs and chicks, straight from our farm in Rahuri",
-     "mr": "राहुरीच्या आमच्या फार्मवरून थेट गावरान चिकन, अंडी आणि पिल्ले"
+     "en": "Gavran chicken, eggs and chicks, straight from our farm in Gulunche",
+     "mr": "गुळुंचे येथील आमच्या फार्मवरून थेट गावरान चिकन, अंडी आणि पिल्ले"
     }
    },
    "intro": {
@@ -2394,8 +2381,8 @@
   "about": {
    "lead": {
     "text": {
-     "en": "Nutri-Egg is a Gavran poultry business in Baragaon Nandur, near Rahuri in Ahilyanagar district.",
-     "mr": "न्यूट्री-एग हा अहिल्यानगर जिल्ह्यातील राहुरीजवळील बारागाव नांदूर येथील गावरान पोल्ट्री व्यवसाय आहे."
+     "en": "Nutrieggo is a Gavran poultry business in Gulunche, Taluka Purandhar, Pune district.",
+     "mr": "न्यूट्रीएगो हा पुणे जिल्ह्यातील पुरंदर तालुक्यातील गुळुंचे येथील गावरान पोल्ट्री व्यवसाय आहे."
     },
     "missing": false
    },
@@ -2413,8 +2400,8 @@
    },
    "intro": {
     "text": {
-     "en": "We sell chicken, eggs and chicks, and work with farmers who raise birds of their own. Nutri-Egg is run by Sandip Natural Farms Pvt. Ltd., the company behind SNF Chicken Hub and SNF Egg Mart.",
-     "mr": "आम्ही चिकन, अंडी आणि पिल्ले विकतो आणि स्वतः कोंबड्या पाळणाऱ्या शेतकऱ्यांसोबत काम करतो. न्यूट्री-एग हा संदीप नॅचरल फार्म्स प्रा. लि. या कंपनीचा ब्रँड आहे. SNF चिकन हब आणि SNF एग मार्ट हेही याच कंपनीचे आहेत."
+     "en": "We sell chicken, eggs and chicks, and work with farmers who raise birds of their own. Nutrieggo is run by Nevase Natural Farm and Nutrieggo LLP.",
+     "mr": "आम्ही चिकन, अंडी आणि पिल्ले विकतो आणि स्वतः कोंबड्या पाळणाऱ्या शेतकऱ्यांसोबत काम करतो. न्यूट्रीएगो हा नेवसे नॅचरल फार्म अँड न्यूट्रीएगो एलएलपी या संस्थेचा ब्रँड आहे."
     },
     "title": {
      "en": "What we do",
@@ -2626,8 +2613,8 @@
    },
    "delivery": {
     "text": {
-     "en": "Test text. We deliver in Rahuri and nearby villages on Tuesday and Friday. Delivery costs ₹40, and is free above ₹1,000. Pay in cash or by UPI.",
-     "mr": "चाचणी मजकूर. राहुरी आणि जवळच्या गावांत मंगळवारी आणि शुक्रवारी डिलिव्हरी. शुल्क ₹40, आणि ₹1,000 पेक्षा जास्त ऑर्डरवर मोफत. रोख किंवा UPI ने पैसे द्या."
+     "en": "Test text. We deliver in Gulunche and nearby villages on Tuesday and Friday. Delivery costs ₹40, and is free above ₹1,000. Pay in cash or by UPI.",
+     "mr": "चाचणी मजकूर. गुळुंचे आणि जवळच्या गावांत मंगळवारी आणि शुक्रवारी डिलिव्हरी. शुल्क ₹40, आणि ₹1,000 पेक्षा जास्त ऑर्डरवर मोफत. रोख किंवा UPI ने पैसे द्या."
     },
     "title": {
      "en": "Delivery and payment",

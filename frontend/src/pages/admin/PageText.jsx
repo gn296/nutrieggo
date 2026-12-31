@@ -20,11 +20,11 @@ export default function PageText() {
   return (
     <Screen title={`Page text: ${label}`} note={locked ? 'Only an owner can change this page.' : 'Each part is saved on its own. The layout stays the same.'}>
       <nav aria-label="Pages" className="mb-8 flex flex-wrap gap-x-5 border-b border-outline/50">
-        {Object.entries(pageSections).map(([key, p]) => <NavLink key={key} to={`/admin/pages?page=${key}`} aria-current={key === page ? 'page' : undefined} className={`tap border-b-2 ${key === page ? 'border-forest font-bold' : 'border-transparent'}`}>{p.label}</NavLink>)}
+        {Object.entries(pageSections).map(([key, p]) => <NavLink key={key} to={`/admin/pages?page=${key}`} aria-current={key === page ? 'page' : undefined} className={`tap border-b-2 ${key === page ? 'border-peacock font-bold' : 'border-transparent'}`}>{p.label}</NavLink>)}
       </nav>
       <Loaded from={from}>{(saved) => Object.entries(sections).map(([key, [title, fields]]) => (
         <section key={`${page}/${key}`} aria-label={title} className="mb-6 bg-white p-5">
-          <h2 className="item-title mb-4">{title}{!saved[key] && <span className="ml-3 text-sm font-medium text-earth-dark">Not written yet</span>}</h2>
+          <h2 className="item-title mb-4">{title}{!saved[key] && <span className="ml-3 text-sm font-medium text-amber">Not written yet</span>}</h2>
           <RecordForm fields={formOf(page, key, fields)} saved={saved[key] ?? null} readOnly={locked} onReload={from.reload} action={`Save ${title.toLowerCase()}`}
             onSave={async (body) => {
               const old = saved[key]

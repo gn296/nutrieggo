@@ -40,7 +40,7 @@ function Sheet({ products, reload }) {
           const wrong = state.wrong?.[v.id]
           const stock = (extra) => <select aria-label={`Availability of ${v.product}, ${v.label.en}`} className={`field ${extra}`} value={n.availability} onChange={(e) => set(v, { availability: e.target.value })}>{Object.entries(availability).map(([k, x]) => <option key={k} value={k}>{x}</option>)}</select>
           return (
-            <tr key={v.id} className={`border-b border-outline/40 align-top ${changed.includes(v) ? 'bg-sand' : ''}`}>
+            <tr key={v.id} className={`border-b border-outline/40 align-top ${changed.includes(v) ? 'bg-mist' : ''}`}>
               <td className="p-3"><b>{v.label.en}</b><span className="block text-stone">{v.product}{!v.is_active && ', hidden'}</span>{stock('mt-2 sm:!hidden')}</td>
               <td className="p-3"><input aria-label={`Price of ${v.product}, ${v.label.en}`} inputMode="decimal" className="field tabular-nums" value={n.price} aria-invalid={wrong ? true : undefined} placeholder="Ask" onChange={(e) => set(v, { price: e.target.value })} />
                 {wrong && <span className="font-medium text-brick">{explain(wrong)}</span>}</td>
@@ -49,7 +49,7 @@ function Sheet({ products, reload }) {
           )
         })}</tbody>
       </table>
-      <div className="sticky bottom-14 flex flex-wrap items-center gap-4 border-t border-outline/50 bg-cream py-3 lg:bottom-0">
+      <div className="sticky bottom-14 flex flex-wrap items-center gap-4 border-t border-outline/50 bg-shell py-3 lg:bottom-0">
         <button type="submit" className="button" disabled={!changed.length || state.saving}>{state.saving ? 'Saving' : changed.length ? `Save ${changed.length} ${changed.length === 1 ? 'row' : 'rows'}` : 'Save'}</button>
         <p role="status">{state.done ? `Saved ${state.done} ${state.done === 1 ? 'row' : 'rows'}. Publish to show it on the website.` : ''}</p>
         {state.error && <div role="alert" className="font-medium text-brick">{state.error.message} Nothing was saved.{state.error.code === 'conflict' && <button type="button" className="text-link tap ml-3" onClick={() => { setTyped({}); setState({}); reload() }}>Load the newest prices</button>}</div>}

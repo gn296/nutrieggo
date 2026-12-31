@@ -30,10 +30,10 @@ export default function Login() {
   const problem = state.problem ?? (status === 'refused' ? 'This account does not have access. Ask the owner.'
     : status === 'offline' ? message : status === 'unset' ? 'Login is not set up yet.' : null)
   return (
-    <main className="grid min-h-dvh place-items-center bg-cream px-5 py-10">
+    <main className="grid min-h-dvh place-items-center bg-shell px-5 py-10">
       <title>Log in | Dashboard</title>
       <div className="w-full max-w-sm">
-        <Logo className="mb-8 text-3xl" />
+        <Logo className="mb-8 h-20" />
         <h1 className="mb-6 text-2xl font-bold">Log in to the dashboard</h1>
         <form onSubmit={submit} className="grid gap-5">
           <label className="block font-medium">Email

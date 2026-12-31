@@ -23,11 +23,11 @@ flowchart TD
 
 ### WhatsApp message
 
-Link format: `https://wa.me/<number>?text=<encoded message>`. The number uses full international form with no plus sign, spaces or dashes, for example `919579382332`. The message is encoded with `encodeURIComponent`.
+Link format: `https://wa.me/<number>?text=<encoded message>`. The number uses full international form with no plus sign, spaces or dashes, for example `918605069128`. The message is encoded with `encodeURIComponent`.
 
 English:
 ```
-Hello Nutri-Egg, I would like to order:
+Hello Nutrieggo, I would like to order:
 
 Product: Gavran Eggs
 Option: Pack of 12
@@ -38,12 +38,12 @@ Estimated total: ₹400
 Name:
 Delivery area:
 
-https://sandipnaturalfarms.com/products/gavran-eggs
+https://nutrieggo.com/products/gavran-eggs
 ```
 
 Marathi:
 ```
-नमस्कार न्यूट्री-एग, मला ऑर्डर द्यायची आहे:
+नमस्कार न्यूट्रीएगो, मला ऑर्डर द्यायची आहे:
 
 उत्पादन: गावरान अंडी
 पर्याय: १२ अंड्यांचा पॅक
@@ -54,7 +54,7 @@ Marathi:
 नाव:
 डिलिव्हरीचा परिसर:
 
-https://sandipnaturalfarms.com/mr/products/gavran-eggs
+https://nutrieggo.com/mr/products/gavran-eggs
 ```
 
 Example prices are those found on the current site. Marathi wording needs review by the team. The customer fills in name and area inside WhatsApp, so the site does not collect them for an order.
@@ -101,7 +101,7 @@ Services or Training page → read what is offered → "Ask about this" → enqu
 
 ## 4. Partner journey
 
-Partner with us page → what Nutri-Egg looks for and offers (text needed from the business) → enquiry with city and message. No investment or income figures are published unless the business supplies and stands behind them.
+Partner with us page → what Nutrieggo looks for and offers (text needed from the business) → enquiry with city and message. No investment or income figures are published unless the business supplies and stands behind them.
 
 ## 5. Staff workflow
 

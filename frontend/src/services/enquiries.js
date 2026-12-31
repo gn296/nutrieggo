@@ -1,6 +1,6 @@
 import { cleanPhone } from '../utils/enquiry.js'
+import { apiBase as base } from './apiBase.js'
 
-const base = import.meta.env.VITE_API_URL
 export const enquiriesConnected = Boolean(base)
 
 // Axios is loaded only when someone uses the form, so other pages stay light.

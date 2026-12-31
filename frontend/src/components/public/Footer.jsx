@@ -12,10 +12,10 @@ export default function Footer({ settings, categories, credits }) {
     [t('footer.policies'), ['privacy', 'terms', 'refunds', ...(credits ? ['credits'] : [])].map((k) => [`/${k}`, t(`nav.${k}`)])],
   ]
   return (
-    <footer className="on-dark bg-forest-deep text-cream">
-      <div className="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:py-20">
-        <div>
-          <Logo light className="text-4xl" />
+    <footer className="on-dark bg-peacock-deep text-shell">
+      <div className="wrap grid grid-cols-2 gap-x-4 gap-y-8 py-10 sm:gap-10 lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:py-20">
+        <div className="col-span-2 sm:col-span-1">
+          <Logo onDark className="h-20 lg:h-24" />
           <address className="mt-6 max-w-xs not-italic">
             {p(settings.address)}
             <ul className="mt-3">
@@ -25,18 +25,18 @@ export default function Footer({ settings, categories, credits }) {
         </div>
         {columns.map(([title, links]) => (
           <div key={title}>
-            <h2 className="font-bold">{title}</h2>
+            <h2 className="item-title text-yolk">{title}</h2>
             <ul className="mt-2">
               {links.map(([path, label]) => <li key={path}><Link className="tap underline-offset-4 hover:underline" to={to(path)}>{label}</Link></li>)}
             </ul>
           </div>
         ))}
       </div>
-      <div className="wrap flex flex-wrap items-center justify-between gap-x-8 gap-y-2 border-t border-cream/20 py-5 text-sm">
+      <div className="wrap flex flex-wrap items-center justify-between gap-x-8 gap-y-2 border-t border-shell/20 py-5 text-sm">
         <p>© {settings.legal_name}{settings.fssai && ` · FSSAI ${settings.fssai}`}</p>
-        <ul className="flex gap-6" aria-label={t('footer.follow')}>
+        {settings.social.length > 0 && <ul className="flex gap-6" aria-label={t('footer.follow')}>
           {settings.social.map(([name, url]) => <li key={name}><a className="tap underline-offset-4 hover:underline" href={url} target="_blank" rel="noreferrer">{name}</a></li>)}
-        </ul>
+        </ul>}
       </div>
     </footer>
   )

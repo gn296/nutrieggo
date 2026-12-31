@@ -4,11 +4,12 @@ import { phoneLink } from '../../components/public/Footer.jsx'
 import ProductCard, { Availability } from '../../components/public/ProductCard.jsx'
 import ResponsiveImage from '../../components/shared/ResponsiveImage.jsx'
 import WhatsAppButton, { useSettings } from '../../components/shared/WhatsAppButton.jsx'
-import { useLanguage } from '../../hooks/useLanguage.js'
+import { languageOf, pick } from '../../config/languages.js'
+import { translate, useLanguage } from '../../hooks/useLanguage.js'
 import { content, orNotFound } from '../../services/content.js'
 import { rupees } from '../../utils/format.js'
-import { pageMeta } from '../../utils/meta.js'
-import { productFacts } from '../../utils/structured.js'
+import { inEachLanguage, pageMeta } from '../../utils/meta.js'
+import { pathFacts, productFacts } from '../../utils/structured.js'
 import { canOrder, clampQuantity } from '../../utils/products.js'
 import { orderMessage } from '../../utils/whatsapp.js'
 
@@ -17,23 +18,34 @@ export async function loader({ params }) {
   const others = content.products.filter((x) => x.slug !== product.slug)
   const related = [...others.filter((x) => x.category === product.category), ...others.filter((x) => x.category !== product.category)].slice(0, 3)
   const guide = product.category === 'gavran-eggs' && content.posts.some((x) => x.slug === 'egg-guide')
-  return { product, related, guide }
+  const { slug, name } = content.categories.find((c) => c.slug === product.category)
+  return { product, related, guide, category: { slug, name } }
 }
+
+const searchWords = (product) => (code) => ({
+  name: pick(product.name, code),
+  prices: product.variants.map((v) => `${pick(v.label, code)} ${v.price == null ? translate(code)('product.askPrice') : rupees(v.price)}`).join(', '),
+})
 
 export const meta = ({ location, loaderData }) => loaderData
   ? pageMeta({
-    location, title: loaderData.product.name, description: loaderData.product.description ?? loaderData.product.name,
-    extra: productFacts(loaderData.product, location.pathname),
+    location, title: inEachLanguage('seo.product.title', searchWords(loaderData.product)), description: inEachLanguage('seo.product.meta', searchWords(loaderData.product)),
+    image: loaderData.product.images[0],
+    extra: [...productFacts(loaderData.product, location.pathname), ...pathFacts([
+      [translate(languageOf(location.pathname))('nav.products'), '/products'],
+      [loaderData.category.name, `/products/category/${loaderData.category.slug}`],
+      [loaderData.product.name, `/products/${loaderData.product.slug}`],
+    ], location.pathname)],
   })
   : []
 
 export default function ProductDetails() {
-  const { product, related, guide } = useLoaderData()
+  const { product, related, guide, category } = useLoaderData()
   // A new product starts fresh, with its own first photo, option and quantity.
-  return <Details key={product.slug} product={product} related={related} guide={guide} />
+  return <Details key={product.slug} product={product} related={related} guide={guide} category={category} />
 }
 
-function Details({ product, related, guide }) {
+function Details({ product, related, guide, category }) {
   const { lang, t, p, to } = useLanguage()
   const { pathname } = useLocation()
   const [params] = useSearchParams()
@@ -62,14 +74,21 @@ function Details({ product, related, guide }) {
 
   return (
     <>
-      <div className="wrap grid gap-x-14 gap-y-8 pt-6 pb-14 lg:grid-cols-12 lg:pt-12 lg:pb-20">
+      <nav aria-label={t('nav.path')} className="wrap pt-2 lg:pt-5">
+        <ol className="flex flex-wrap items-center gap-x-2 text-stone">
+          {[[t('nav.home'), '/'], [t('nav.products'), '/products'], [p(category.name), `/products/category/${category.slug}`]].map(([name, path], i) => (
+            <li key={path} className="flex items-center gap-x-2">{i > 0 && <span aria-hidden="true">/</span>}<Link className="tap underline underline-offset-4 hover:text-peacock" to={to(path)}>{name}</Link></li>
+          ))}
+        </ol>
+      </nav>
+      <div className="wrap grid gap-x-14 gap-y-8 pt-2 pb-14 lg:grid-cols-12 lg:pt-4 lg:pb-20">
         <div className="lg:col-span-7">
           <ResponsiveImage image={image} alt={p(image.alt_text)} priority sizes="(min-width: 1024px) 55vw, 100vw" className="aspect-[4/3] object-cover" />
           {product.images.length > 1 && (
-            <div role="group" aria-label={t('product.photos')} className="mt-3 grid grid-cols-5 gap-3">
+            <div role="group" aria-label={t('product.photos')} className="mt-3 grid grid-cols-6 gap-1.5 sm:gap-3">
               {product.images.map((x, i) => (
                 <button key={x.public_id} type="button" aria-pressed={i === photo} aria-label={t('product.showPhoto', { number: i + 1 })} onClick={() => setPhoto(i)}
-                  className={`border-2 ${i === photo ? 'border-forest' : 'border-transparent hover:border-leaf'}`}>
+                  className={`rounded-lg border-3 ${i === photo ? 'border-peacock' : 'border-transparent hover:border-yolk'}`}>
                   <ResponsiveImage image={x} alt="" sizes="6rem" className="aspect-square object-cover" />
                 </button>
               ))}
@@ -85,8 +104,8 @@ function Details({ product, related, guide }) {
             <legend className="mb-2 font-bold">{t('product.option')}</legend>
             <div className="grid gap-2">
               {product.variants.map((v) => (
-                <label key={v.id} className={`flex min-h-13 cursor-pointer items-center gap-3 rounded-sm border px-4 py-2 has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-forest ${v.id === variant.id ? 'border-forest bg-white shadow-[inset_0_0_0_1px_var(--color-forest)]' : 'border-outline hover:border-forest'}`}>
-                  <input type="radio" name="option" value={v.id} checked={v.id === variant.id} onChange={() => choose(v)} className="size-4 accent-forest outline-none" />
+                <label key={v.id} className={`flex min-h-13 cursor-pointer items-center gap-3 rounded-sm border px-4 py-2 has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-peacock ${v.id === variant.id ? 'border-peacock bg-yolk-pale shadow-[inset_0_0_0_1px_var(--color-peacock)]' : 'border-outline bg-white hover:border-peacock'}`}>
+                  <input type="radio" name="option" value={v.id} checked={v.id === variant.id} onChange={() => choose(v)} className="size-4 accent-peacock outline-none" />
                   <span className="font-medium">{p(v.label)}</span>
                   <Availability value={v.availability} />
                   <span className="ml-auto font-bold tabular-nums">{v.price == null ? t('product.askPrice') : rupees(v.price)}</span>
@@ -99,11 +118,11 @@ function Details({ product, related, guide }) {
             <div>
               <label htmlFor="quantity" className="mb-2 block font-bold">{t('product.quantity')}</label>
               <div className="flex">
-                <button type="button" className="size-12 rounded-l-sm border border-outline text-xl hover:bg-sand" aria-label={t('product.less')} onClick={() => setQuantity(clampQuantity(quantity - 1, variant))}>−</button>
+                <button type="button" className="size-12 rounded-l-sm bg-white border border-outline text-xl hover:bg-mist" aria-label={t('product.less')} onClick={() => setQuantity(clampQuantity(quantity - 1, variant))}>−</button>
                 <input id="quantity" type="number" inputMode="numeric" min={variant.min_quantity} max={variant.max_quantity ?? undefined} value={quantity}
                   onChange={(e) => setQuantity(e.target.value)} onBlur={(e) => setQuantity(clampQuantity(e.target.value, variant))}
                   className="h-12 w-18 [appearance:textfield] border-y border-outline bg-white text-center font-bold tabular-nums [&::-webkit-inner-spin-button]:appearance-none" />
-                <button type="button" className="size-12 rounded-r-sm border border-outline text-xl hover:bg-sand" aria-label={t('product.more')} onClick={() => setQuantity(clampQuantity(Number(quantity) + 1, variant))}>+</button>
+                <button type="button" className="size-12 rounded-r-sm bg-white border border-outline text-xl hover:bg-mist" aria-label={t('product.more')} onClick={() => setQuantity(clampQuantity(Number(quantity) + 1, variant))}>+</button>
               </div>
               {variant.min_quantity > 1 && <p className="mt-1 text-sm text-stone">{t('product.minimum', { count: variant.min_quantity })}</p>}
             </div>
@@ -138,15 +157,15 @@ function Details({ product, related, guide }) {
       {related.length > 0 && <section className="border-t border-outline/30">
         <div className="wrap py-14 lg:py-20">
           <h2 className="section-title">{t('product.related')}</h2>
-          <ul className="mt-6 grid gap-x-6 gap-y-10 sm:grid-cols-3">{related.map((x) => <li key={x.slug}><ProductCard product={x} /></li>)}</ul>
+          <ul className="mt-6 grid grid-cols-2 gap-x-3 gap-y-8 sm:grid-cols-3 sm:gap-x-6">{related.map((x) => <li key={x.slug}><ProductCard product={x} /></li>)}</ul>
         </div>
       </section>}
 
       {orderable && (
-        <div className="sticky bottom-0 z-20 border-t border-outline/40 bg-cream lg:hidden">
-          <div className="wrap flex items-center gap-4 py-2.5">
-            <p className="leading-tight"><span className="block text-sm text-stone">{quantity} × {p(variant.label)}</span><span className="text-lg font-bold tabular-nums">{total}</span></p>
-            <WhatsAppButton label={t('action.whatsapp')} message={message} className="ml-auto !px-4" />
+        <div className="sticky bottom-0 z-20 border-t border-outline/40 bg-white lg:hidden">
+          <div className="wrap flex items-center gap-3 py-2.5">
+            <p className="min-w-0 leading-tight"><span className="block truncate text-sm text-stone">{quantity} × {p(variant.label)}</span><span className="text-lg font-bold tabular-nums">{total}</span></p>
+            <WhatsAppButton label={t('action.whatsapp')} message={message} className="ml-auto shrink-0 !px-4 text-base whitespace-nowrap" />
           </div>
         </div>
       )}

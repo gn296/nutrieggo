@@ -6,10 +6,10 @@ import { AskProvider, SessionProvider, useSession } from '../context/AdminContex
 import { useUnsavedGuard } from '../hooks/useUnsaved.js'
 import { logOut } from '../services/firebase.js'
 
-export const meta = () => [{ title: 'Dashboard | Nutri-Egg' }, { name: 'robots', content: 'noindex' }]
+export const meta = () => [{ title: 'Dashboard | Nutrieggo' }, { name: 'robots', content: 'noindex' }]
 
-const link = ({ isActive }) => `flex min-h-10 items-center rounded-sm px-3 ${isActive ? 'bg-forest-deep font-bold text-white' : 'text-cream hover:bg-forest-deep'}`
-const tab = ({ isActive }) => `flex min-h-14 flex-1 items-center justify-center text-sm ${isActive ? 'font-bold text-white underline decoration-2 underline-offset-8' : 'text-cream'}`
+const link = ({ isActive }) => `flex min-h-10 items-center rounded-sm px-3 ${isActive ? 'bg-peacock-deep font-bold text-white' : 'text-shell hover:bg-peacock-deep'}`
+const tab = ({ isActive }) => `flex min-h-14 flex-1 items-center justify-center text-sm ${isActive ? 'font-bold text-white underline decoration-2 underline-offset-8' : 'text-shell'}`
 const Message = ({ children }) => <main className="mx-auto max-w-md px-5 py-24 text-center text-lg" role="status">{children}</main>
 
 function Frame() {
@@ -32,11 +32,11 @@ function Frame() {
   if (status !== 'in' || atLogin) return <Message>Opening the dashboard</Message>
   const groups = adminMenu.map(([name, items]) => [name, items.filter((x) => !x.owner || isOwner)]).filter(([, items]) => items.length)
   return (
-    <div className="min-h-dvh bg-cream lg:grid lg:grid-cols-[15rem_1fr]">
+    <div className="min-h-dvh bg-shell lg:grid lg:grid-cols-[15rem_1fr]">
       <a href="#main" className="button sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50">Skip to content</a>
-      <div className="on-dark hidden bg-forest lg:block">
-        <nav aria-label="Dashboard" className="sticky top-0 flex max-h-dvh min-h-dvh flex-col overflow-y-auto p-4 text-cream">
-          <p className="mb-5 px-3 pt-2 font-display text-lg leading-tight font-semibold">Nutri-Egg</p>
+      <div className="on-dark hidden bg-peacock lg:block">
+        <nav aria-label="Dashboard" className="sticky top-0 flex max-h-dvh min-h-dvh flex-col overflow-y-auto p-4 text-shell">
+          <p className="mb-5 px-3 pt-2 font-display text-lg leading-tight font-semibold">Nutrieggo</p>
           {groups.map(([name, items]) => (
             <div key={name} className="mb-4">
               {name && <p className="px-3 pb-1 text-sm opacity-80">{name}</p>}
@@ -53,7 +53,7 @@ function Frame() {
         <PublishBar />
         <main id="main" tabIndex={-1} className="mx-auto max-w-5xl px-4 py-6 outline-none sm:px-8 lg:py-8"><Outlet /></main>
       </div>
-      <nav aria-label="Main screens" className="on-dark fixed inset-x-0 bottom-0 z-30 flex bg-forest pb-[env(safe-area-inset-bottom)] lg:hidden">
+      <nav aria-label="Main screens" className="on-dark fixed inset-x-0 bottom-0 z-30 flex bg-peacock pb-[env(safe-area-inset-bottom)] lg:hidden">
         {[['/admin', 'Overview'], ['/admin/enquiries', 'Enquiries'], ['/admin/products', 'Products'], ['/admin/more', 'More']].map(([to, label]) => <NavLink key={to} end={to === '/admin'} className={tab} to={to}>{label}</NavLink>)}
       </nav>
     </div>

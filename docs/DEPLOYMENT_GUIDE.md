@@ -115,7 +115,7 @@ Migrations do not run in the start command, because the server restarts often on
 1. Find out who controls each domain. Record current DNS, **including email (MX) records**, before touching anything.
 2. Test the full site on its temporary Cloudflare address.
 3. Lower the DNS waiting time a day before.
-4. Point the chosen domain (`sandipnaturalfarms.com` until a Nutri-Egg domain is decided) to Cloudflare Pages.
+4. Point `nutrieggo.com` to Cloudflare Pages.
 5. Add the redirects from [WEBSITE_STRUCTURE.md](WEBSITE_STRUCTURE.md) for all three domains. `frontend/public/_redirects` already covers the old addresses on `sandipnaturalfarms.com`, except `/youtube`. The other two domains need redirect rules in Cloudflare.
 6. Update CORS, Firebase authorised domains and Turnstile hostnames.
 7. Submit the sitemap in Google Search Console.

@@ -30,10 +30,10 @@ export function Loaded({ from, children }) {
   return children(from.data)
 }
 
-const tones = { Active: 'text-leaf-dark', Published: 'text-leaf-dark', Shown: 'text-leaf-dark', New: 'text-brick', Spam: 'text-stone', Archived: 'text-stone', Hidden: 'text-stone', Closed: 'text-stone' }
-export const Tag = ({ children }) => <span className={`font-semibold whitespace-nowrap ${tones[children] ?? 'text-earth-dark'}`}>{children}</span>
+const tones = { Active: 'text-leaf', Published: 'text-leaf', Shown: 'text-leaf', New: 'text-brick', Spam: 'text-stone', Archived: 'text-stone', Hidden: 'text-stone', Closed: 'text-stone' }
+export const Tag = ({ children }) => <span className={`font-semibold whitespace-nowrap ${tones[children] ?? 'text-amber'}`}>{children}</span>
 export const StatusTag = ({ item }) => <Tag>{statusName(item)}</Tag>
-export const NoMarathi = ({ of }) => (missingMarathi(of) ? <span className="text-sm text-earth-dark">Marathi missing</span> : null)
+export const NoMarathi = ({ of }) => (missingMarathi(of) ? <span className="text-sm text-amber">Marathi missing</span> : null)
 
 export function Pager({ page, size, total, onPage }) {
   const last = Math.max(1, Math.ceil(total / size))

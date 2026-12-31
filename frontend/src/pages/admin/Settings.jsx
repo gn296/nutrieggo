@@ -11,7 +11,7 @@ export default function Settings() {
   const from = useLoad(async () => Object.fromEntries((await api.get('/settings')).map((s) => [s.key, s])))
   const checks = {
     whatsapp: async ({ value }) => {
-      if (value) window.open(whatsappLink(value.replace(/^\D*(?=\d{10}$)/, '91'), 'Test from the Nutri-Egg dashboard'), '_blank', 'noopener')
+      if (value) window.open(whatsappLink(value.replace(/^\D*(?=\d{10}$)/, '91'), 'Test from the Nutrieggo dashboard'), '_blank', 'noopener')
       return ask({ title: 'Did the right WhatsApp chat open?', text: `A test chat with ${value} opened in a new tab. If the number is wrong, every order from the website is lost.`, action: 'Yes, save this number', cancel: 'No, go back' })
     },
     content_status: async ({ value }) => value.temporary || ask({ title: 'Is everything on the site real now?', text: 'Photos, prices, services and contact details must all be the farm’s own. The website may go live after this.', action: 'Yes, all of it is real' }),

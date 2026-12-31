@@ -256,7 +256,7 @@ test('questions can be added, moved and deleted, and services need confirmation'
 test('page text and settings', async ({ page }) => {
   await logIn(page, owner, '/admin/pages')
   const top = page.getByRole('region', { name: 'Top of the page' })
-  await top.getByRole('group', { name: 'Heading' }).getByLabel('English').fill('Fresh from Rahuri')
+  await top.getByRole('group', { name: 'Heading' }).getByLabel('English').fill('Fresh from Gulunche')
   await top.getByRole('button', { name: 'Save top of the page' }).click()
   await expect(top.getByText('Saved')).toBeVisible()
   await page.goto('/admin/settings')
@@ -270,7 +270,7 @@ test('page text and settings', async ({ page }) => {
   await number.getByRole('button', { name: /Save/ }).click()
   expect(await page.evaluate(() => window.opened)).toContain('wa.me/919876501234')
   await page.getByRole('dialog').getByRole('button', { name: 'No, go back' }).click()
-  await number.getByLabel('WhatsApp number').fill('+919579382332')
+  await number.getByLabel('WhatsApp number').fill('+918605069128')
   const sample = page.getByRole('region', { name: 'Sample content' })
   await expect(sample.getByRole('checkbox')).toBeChecked()
 })
@@ -305,7 +305,7 @@ const screens = ['', '/enquiries', '/products', '/product', '/prices', '/categor
 test('every screen fits a phone and a computer, and is accessible', async ({ page }) => {
   test.setTimeout(180_000)
   const sent = await page.request.post(`${process.env.VITE_API_URL}/api/v1/enquiries`, {
-    data: { type: 'bulk_order', name: 'Hotel Annapurna and Family Restaurant', phone: '9820044556', city: 'Rahuri', message: 'Need 40 trays every week.', consent: true },
+    data: { type: 'bulk_order', name: 'Hotel Annapurna and Family Restaurant', phone: '9820044556', city: 'Gulunche', message: 'Need 40 trays every week.', consent: true },
   })
   expect(sent.ok()).toBe(true)
   await logIn(page, owner)
@@ -330,7 +330,7 @@ test('every screen fits a phone and a computer, and is accessible', async ({ pag
 test('publish: saved changes reach the public website', async ({ page }) => {
   test.setTimeout(180_000)
   await page.goto('/')
-  await expect(page.getByRole('heading', { level: 1 })).not.toHaveText('Fresh from Rahuri')
+  await expect(page.getByRole('heading', { level: 1 })).not.toHaveText('Fresh from Gulunche')
   await logIn(page, owner)
   await expect(page.getByText(/changes not yet live/)).toBeVisible()
   await page.getByRole('button', { name: 'Show list' }).click()
@@ -342,7 +342,7 @@ test('publish: saved changes reach the public website', async ({ page }) => {
   await expect(page.getByText('Live. The website now shows your changes.')).toBeVisible({ timeout: 90_000 })
   console.log(`Published in ${Math.round((Date.now() - started) / 1000)} s`)
   await page.goto('/')
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fresh from Rahuri')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fresh from Gulunche')
   await page.goto('/products/gavran-eggs')
   await expect(page.getByText('₹215').first()).toBeVisible()
   await page.goto('/products/desi-ghee-1-litre')
